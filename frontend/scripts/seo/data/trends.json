@@ -1,33 +1,5 @@
 [
   {
-    "title": "earthquake manila",
-    "traffic": 200,
-    "date": "2026-10-14",
-    "intents": [],
-    "areaSlug": "manila"
-  },
-  {
-    "title": "atasha muhlach boyfriend",
-    "traffic": 500,
-    "date": "2026-10-14",
-    "intents": [],
-    "areaSlug": "manila"
-  },
-  {
-    "title": "davao city",
-    "traffic": 100,
-    "date": "2026-10-14",
-    "intents": [],
-    "areaSlug": "manila"
-  },
-  {
-    "title": "gma news",
-    "traffic": 200,
-    "date": "2026-10-14",
-    "intents": [],
-    "areaSlug": "marikina"
-  },
-  {
     "title": "inter miami vs new york city",
     "traffic": 500,
     "date": "2026-10-15",
@@ -688,5 +660,25 @@
       "food-trip"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "pagasa weather forecast",
+    "traffic": 500,
+    "date": "2026-11-29",
+    "intents": [
+      "rainy-day",
+      "cafe",
+      "mall",
+      "cinema",
+      "museum"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "spikers turf",
+    "traffic": 100,
+    "date": "2026-11-29",
+    "intents": [],
+    "areaSlug": "manila"
   }
 ]
