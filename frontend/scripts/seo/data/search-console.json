@@ -1,44 +1,50 @@
 {
   "range": {
-    "startDate": "2026-10-23",
-    "endDate": "2026-11-20"
+    "startDate": "2026-10-31",
+    "endDate": "2026-11-28"
   },
   "queries": [
     {
-      "query": "pradera island theme park",
-      "clicks": 3,
-      "impressions": 565,
-      "position": 11.042477876106195
+      "query": "pradera island theme park ticket price 2026",
+      "clicks": 5,
+      "impressions": 263,
+      "position": 8.505703422053232
     },
     {
-      "query": "pradera island theme park ticket price 2026",
+      "query": "pradera island theme park",
       "clicks": 3,
-      "impressions": 162,
-      "position": 7.901234567901234
+      "impressions": 575,
+      "position": 10.982608695652173
     },
     {
       "query": "communal ranch entrance fee 2026",
       "clicks": 2,
-      "impressions": 24,
-      "position": 6
+      "impressions": 30,
+      "position": 5.733333333333333
     },
     {
       "query": "pradera water park",
       "clicks": 2,
-      "impressions": 77,
-      "position": 7.87012987012987
+      "impressions": 78,
+      "position": 7.871794871794871
+    },
+    {
+      "query": "ardent hot spring entrance fee",
+      "clicks": 1,
+      "impressions": 21,
+      "position": 8.333333333333332
     },
     {
       "query": "bahay ni rizal entrance fee",
       "clicks": 1,
-      "impressions": 4,
-      "position": 5.5
+      "impressions": 9,
+      "position": 4.555555555555555
     },
     {
       "query": "bilar man made forest entrance fee",
       "clicks": 1,
-      "impressions": 18,
-      "position": 6.388888888888889
+      "impressions": 24,
+      "position": 6.25
     },
     {
       "query": "buwakan ni alejandra entrance fee 2026",
@@ -53,28 +59,34 @@
       "position": 4
     },
     {
+      "query": "esmeris farm",
+      "clicks": 1,
+      "impressions": 106,
+      "position": 10.320754716981131
+    },
+    {
       "query": "esmeris farm liliw laguna",
       "clicks": 1,
-      "impressions": 17,
-      "position": 9.941176470588236
+      "impressions": 43,
+      "position": 10.55813953488372
     },
     {
-      "query": "hinulugang taktak entrance fee 2026",
+      "query": "gala tayo",
       "clicks": 1,
-      "impressions": 35,
-      "position": 7.828571428571428
-    },
-    {
-      "query": "how to get there",
-      "clicks": 1,
-      "impressions": 1,
-      "position": 38
+      "impressions": 22,
+      "position": 1.4545454545454546
     },
     {
       "query": "kao club",
       "clicks": 1,
       "impressions": 4,
       "position": 4
+    },
+    {
+      "query": "monte maria",
+      "clicks": 1,
+      "impressions": 12,
+      "position": 2.333333333333333
     },
     {
       "query": "pampanga water park",
@@ -85,14 +97,20 @@
     {
       "query": "patar beach bolinao, pangasinan entrance fee",
       "clicks": 1,
-      "impressions": 10,
-      "position": 8.1
+      "impressions": 18,
+      "position": 7.777777777777778
     },
     {
       "query": "pradera island theme park where to buy tickets",
       "clicks": 1,
       "impressions": 2,
       "position": 11.5
+    },
+    {
+      "query": "pradera islands theme park ticket price",
+      "clicks": 1,
+      "impressions": 20,
+      "position": 7.2
     },
     {
       "query": "pradera islands water park",
@@ -107,22 +125,82 @@
       "position": 11
     },
     {
-      "query": "10 000 roses entrance fee",
+      "query": "tagbibinta falls davao de oro",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 36
+    },
+    {
+      "query": "toyo eatery manila",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 15.166666666666666
+    },
+    {
+      "query": "where to eat in quezon city with family",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 9
+    },
+    {
+      "query": "10 000 roses cebu",
       "clicks": 0,
       "impressions": 1,
-      "position": 10
+      "position": 3
+    },
+    {
+      "query": "10 000 roses cebu entrance fee",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 10.6
+    },
+    {
+      "query": "10 000 roses cebu entrance fee 2026",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "query": "10 000 roses entrance fee",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9
     },
     {
       "query": "10 thousand roses",
       "clicks": 0,
+      "impressions": 2,
+      "position": 11.5
+    },
+    {
+      "query": "10 thousand roses cebu",
+      "clicks": 0,
       "impressions": 1,
-      "position": 14
+      "position": 13
     },
     {
       "query": "10,000 roses",
       "clicks": 0,
       "impressions": 1,
       "position": 3
+    },
+    {
+      "query": "10,000 roses cebu entrance fee",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8
+    },
+    {
+      "query": "10,000 roses entrance fee",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "query": "10,000 roses entrance fee 2026",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7.5
     },
     {
       "query": "1000 roses cordova",
@@ -133,32 +211,80 @@
     {
       "query": "10000 roses",
       "clicks": 0,
-      "impressions": 2,
-      "position": 14
+      "impressions": 10,
+      "position": 4.8
+    },
+    {
+      "query": "10000 roses cafe & more photos",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "query": "10000 roses cebu",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 2
+    },
+    {
+      "query": "10000 roses cebu entrance fee",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 7.833333333333333
+    },
+    {
+      "query": "10000 roses cebu location",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
     },
     {
       "query": "10000 roses entrance fee",
       "clicks": 0,
-      "impressions": 1,
-      "position": 6
+      "impressions": 8,
+      "position": 10.75
     },
     {
-      "query": "10k roses cordova",
+      "query": "10k roses",
       "clicks": 0,
       "impressions": 1,
       "position": 12
     },
     {
-      "query": "10k roses entrance fee",
+      "query": "10k roses cebu",
       "clicks": 0,
       "impressions": 1,
-      "position": 8
+      "position": 2
+    },
+    {
+      "query": "10k roses cebu entrance fee",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "query": "10k roses cordova",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 11
+    },
+    {
+      "query": "10k roses entrance fee",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 10.333333333333334
     },
     {
       "query": "10k roses entrance fee 2026",
       "clicks": 0,
-      "impressions": 2,
-      "position": 2.5
+      "impressions": 5,
+      "position": 3.2
+    },
+    {
+      "query": "11 islands zamboanga city",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 21
     },
     {
       "query": "4860 calle real",
@@ -167,16 +293,34 @@
       "position": 47
     },
     {
-      "query": "7 commandos beach el nido",
+      "query": "7 commando beach",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 23
+    },
+    {
+      "query": "7 commando beach el nido",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10.5
+    },
+    {
+      "query": "7 commandos beach",
       "clicks": 0,
       "impressions": 1,
-      "position": 72
+      "position": 4
+    },
+    {
+      "query": "7 commandos beach el nido",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 71
     },
     {
       "query": "7 commandos el nido",
       "clicks": 0,
-      "impressions": 1,
-      "position": 93
+      "impressions": 3,
+      "position": 68
     },
     {
       "query": "activities to do in palawan",
@@ -193,14 +337,20 @@
     {
       "query": "aguinaldo shrine",
       "clicks": 0,
-      "impressions": 2,
-      "position": 28
+      "impressions": 8,
+      "position": 7.75
     },
     {
       "query": "aguinaldo shrine entrance fee",
       "clicks": 0,
-      "impressions": 25,
-      "position": 5.88
+      "impressions": 19,
+      "position": 6.315789473684211
+    },
+    {
+      "query": "aguinaldo shrine kawit cavite",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
     },
     {
       "query": "aguinaldo shrine opening hours",
@@ -209,28 +359,22 @@
       "position": 6.5
     },
     {
-      "query": "al lio burgos",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 29
-    },
-    {
       "query": "alegria falls",
       "clicks": 0,
-      "impressions": 1,
-      "position": 31
+      "impressions": 2,
+      "position": 29.5
     },
     {
       "query": "alegria falls cebu",
       "clicks": 0,
-      "impressions": 1,
-      "position": 33
+      "impressions": 2,
+      "position": 31
     },
     {
       "query": "alicia panoramic park",
       "clicks": 0,
-      "impressions": 2,
-      "position": 10.5
+      "impressions": 1,
+      "position": 10
     },
     {
       "query": "alicia panoramic park entrance fee",
@@ -247,20 +391,26 @@
     {
       "query": "aling lucing dau",
       "clicks": 0,
-      "impressions": 24,
-      "position": 8.458333333333332
+      "impressions": 25,
+      "position": 8.32
     },
     {
       "query": "aliw falls",
       "clicks": 0,
-      "impressions": 1,
-      "position": 36
+      "impressions": 33,
+      "position": 11.696969696969697
+    },
+    {
+      "query": "aliw falls entrance fee",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 8.5
     },
     {
       "query": "aliw falls laguna entrance fee",
       "clicks": 0,
-      "impressions": 1,
-      "position": 10
+      "impressions": 4,
+      "position": 6.25
     },
     {
       "query": "aliw falls lucban",
@@ -284,7 +434,13 @@
       "query": "amorap",
       "clicks": 0,
       "impressions": 3,
-      "position": 15.333333333333334
+      "position": 13.333333333333334
+    },
+    {
+      "query": "amorap - asenso misamis occidental recreation and adventure park",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
     },
     {
       "query": "amorap address",
@@ -295,8 +451,8 @@
     {
       "query": "amorap contact number",
       "clicks": 0,
-      "impressions": 7,
-      "position": 10.285714285714286
+      "impressions": 11,
+      "position": 10.636363636363637
     },
     {
       "query": "amorap day tour",
@@ -307,32 +463,26 @@
     {
       "query": "amorap entrance fee",
       "clicks": 0,
-      "impressions": 63,
-      "position": 9.698412698412698
+      "impressions": 61,
+      "position": 9.59016393442623
     },
     {
       "query": "amorap misamis occidental",
       "clicks": 0,
-      "impressions": 3,
-      "position": 17.333333333333332
+      "impressions": 9,
+      "position": 13
     },
     {
       "query": "amorap misamis occidental entrance fee",
       "clicks": 0,
-      "impressions": 11,
-      "position": 9.818181818181818
-    },
-    {
-      "query": "amorap misamis occidental location",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 10
+      "impressions": 9,
+      "position": 10.333333333333334
     },
     {
       "query": "amorap misamis occidental rates",
       "clicks": 0,
-      "impressions": 3,
-      "position": 8.333333333333332
+      "impressions": 2,
+      "position": 6
     },
     {
       "query": "amorap ocean villa",
@@ -343,8 +493,8 @@
     {
       "query": "amorap ocean villa rates",
       "clicks": 0,
-      "impressions": 47,
-      "position": 9.872340425531915
+      "impressions": 48,
+      "position": 9.895833333333334
     },
     {
       "query": "amorap philippines",
@@ -355,8 +505,8 @@
     {
       "query": "amorap price",
       "clicks": 0,
-      "impressions": 11,
-      "position": 10
+      "impressions": 10,
+      "position": 10.4
     },
     {
       "query": "amorap price list",
@@ -367,44 +517,56 @@
     {
       "query": "amorap price per night",
       "clicks": 0,
-      "impressions": 5,
-      "position": 10.4
+      "impressions": 6,
+      "position": 10.5
     },
     {
       "query": "amorap prices",
       "clicks": 0,
-      "impressions": 6,
-      "position": 10.333333333333334
+      "impressions": 8,
+      "position": 10.125
     },
     {
       "query": "amorap rate",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "position": 11
     },
     {
       "query": "amorap rates",
       "clicks": 0,
-      "impressions": 30,
-      "position": 10.8
+      "impressions": 27,
+      "position": 10.851851851851851
     },
     {
       "query": "amorap rates per night",
       "clicks": 0,
-      "impressions": 26,
-      "position": 9.884615384615385
+      "impressions": 21,
+      "position": 9.952380952380953
+    },
+    {
+      "query": "amorap resort",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 18
+    },
+    {
+      "query": "amorap resort philippines",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
     },
     {
       "query": "amorap room rates",
       "clicks": 0,
-      "impressions": 4,
-      "position": 11.75
+      "impressions": 6,
+      "position": 11.333333333333334
     },
     {
       "query": "amorap room rates per night",
       "clicks": 0,
-      "impressions": 12,
-      "position": 10.416666666666666
+      "impressions": 13,
+      "position": 10.538461538461538
     },
     {
       "query": "amorap website",
@@ -437,34 +599,28 @@
       "position": 17.666666666666668
     },
     {
-      "query": "antipolo cloud 9 hanging bridge",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 18
-    },
-    {
       "query": "ardent hot spring",
       "clicks": 0,
-      "impressions": 2,
-      "position": 33.5
+      "impressions": 10,
+      "position": 19
     },
     {
       "query": "ardent hot spring camiguin",
       "clicks": 0,
-      "impressions": 6,
-      "position": 35.5
+      "impressions": 8,
+      "position": 28.375
     },
     {
       "query": "ardent hot spring camiguin entrance fee",
       "clicks": 0,
-      "impressions": 4,
-      "position": 19.5
+      "impressions": 7,
+      "position": 15.285714285714286
     },
     {
       "query": "ardent hot spring closing time",
       "clicks": 0,
-      "impressions": 3,
-      "position": 10
+      "impressions": 5,
+      "position": 9.2
     },
     {
       "query": "ardent hot spring direction",
@@ -473,22 +629,40 @@
       "position": 10
     },
     {
-      "query": "ardent hot spring entrance fee",
+      "query": "ardent hot spring mambajao camiguin",
       "clicks": 0,
-      "impressions": 16,
-      "position": 9
+      "impressions": 1,
+      "position": 18
     },
     {
       "query": "ardent hot spring operating hours",
       "clicks": 0,
+      "impressions": 3,
+      "position": 10.333333333333334
+    },
+    {
+      "query": "ardent hot springs",
+      "clicks": 0,
       "impressions": 1,
-      "position": 10
+      "position": 57
+    },
+    {
+      "query": "ardent spring camiguin",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
     },
     {
       "query": "are philippines safe",
       "clicks": 0,
+      "impressions": 2,
+      "position": 54.5
+    },
+    {
+      "query": "are the philippines safe",
+      "clicks": 0,
       "impressions": 1,
-      "position": 52
+      "position": 65
     },
     {
       "query": "atulayan",
@@ -499,8 +673,14 @@
     {
       "query": "atulayan island",
       "clicks": 0,
-      "impressions": 17,
-      "position": 13.529411764705882
+      "impressions": 14,
+      "position": 13.642857142857142
+    },
+    {
+      "query": "available amenities",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
     },
     {
       "query": "bacolor church",
@@ -509,40 +689,46 @@
       "position": 7
     },
     {
+      "query": "bacolor church pampanga",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
       "query": "bacolor pampanga church",
       "clicks": 0,
       "impressions": 1,
       "position": 9
     },
     {
-      "query": "bacolor san guillermo parish church",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 12
-    },
-    {
       "query": "badian beach",
       "clicks": 0,
-      "impressions": 2,
-      "position": 67.5
+      "impressions": 3,
+      "position": 66.33333333333333
     },
     {
-      "query": "baguio date spots",
+      "query": "baguio city public market",
       "clicks": 0,
-      "impressions": 2,
-      "position": 11
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "query": "baguio date ideas",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 16
     },
     {
       "query": "baguio food trip",
       "clicks": 0,
       "impressions": 4,
-      "position": 39.25
+      "position": 29.25
     },
     {
       "query": "baguio foodtrip",
       "clicks": 0,
-      "impressions": 2,
-      "position": 81
+      "impressions": 1,
+      "position": 85
     },
     {
       "query": "baguio for kids",
@@ -563,6 +749,18 @@
       "position": 30
     },
     {
+      "query": "balay na bato",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 44
+    },
+    {
+      "query": "balay na bato iloilo",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 57
+    },
+    {
       "query": "banawe terraces",
       "clicks": 0,
       "impressions": 1,
@@ -571,26 +769,32 @@
     {
       "query": "bangaan",
       "clicks": 0,
-      "impressions": 8,
-      "position": 11.75
+      "impressions": 12,
+      "position": 12.166666666666666
+    },
+    {
+      "query": "bangaan rice terraces",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 5
     },
     {
       "query": "bangaan village",
       "clicks": 0,
-      "impressions": 9,
-      "position": 8.222222222222221
-    },
-    {
-      "query": "banol beach",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 90.5
+      "impressions": 19,
+      "position": 8
     },
     {
       "query": "banol beach coron",
       "clicks": 0,
       "impressions": 2,
       "position": 59.5
+    },
+    {
+      "query": "barkada bar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10.5
     },
     {
       "query": "barkada restaurant",
@@ -601,26 +805,14 @@
     {
       "query": "barkada street",
       "clicks": 0,
-      "impressions": 4,
-      "position": 9.5
+      "impressions": 5,
+      "position": 9.4
     },
     {
       "query": "barkadas",
       "clicks": 0,
       "impressions": 1,
       "position": 19
-    },
-    {
-      "query": "bat cave samal",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 40
-    },
-    {
-      "query": "bat cave samal entrance fee",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 43
     },
     {
       "query": "batad banaue",
@@ -631,20 +823,32 @@
     {
       "query": "batad banaue rice terraces",
       "clicks": 0,
-      "impressions": 4,
-      "position": 59.5
+      "impressions": 3,
+      "position": 67
     },
     {
       "query": "batad rice terraces",
       "clicks": 0,
-      "impressions": 6,
-      "position": 72.5
+      "impressions": 4,
+      "position": 75.5
     },
     {
       "query": "batad rice terraces philippines",
       "clicks": 0,
-      "impressions": 2,
-      "position": 59
+      "impressions": 1,
+      "position": 48
+    },
+    {
+      "query": "batangas mama mary shrine",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "query": "batangas shrine monte maria",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
     },
     {
       "query": "beach ni kap",
@@ -653,10 +857,16 @@
       "position": 10
     },
     {
+      "query": "beach resort in dinadiawan",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
       "query": "beaches in patar pangasinan",
       "clicks": 0,
-      "impressions": 3,
-      "position": 35.666666666666664
+      "impressions": 2,
+      "position": 37
     },
     {
       "query": "beaches in quezon province",
@@ -671,28 +881,40 @@
       "position": 37
     },
     {
+      "query": "best family restaurants in quezon city",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "query": "best hang out spots near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
       "query": "best place for sunset near me",
       "clicks": 0,
       "impressions": 1,
       "position": 6
     },
     {
-      "query": "best place to propose in baguio",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 21
-    },
-    {
       "query": "best restaurant quezon city",
       "clicks": 0,
-      "impressions": 12,
-      "position": 80.41666666666667
+      "impressions": 6,
+      "position": 80.83333333333333
+    },
+    {
+      "query": "best restaurants in qc",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4
     },
     {
       "query": "best restaurants in quezon city",
       "clicks": 0,
-      "impressions": 3,
-      "position": 89.33333333333333
+      "impressions": 1,
+      "position": 98
     },
     {
       "query": "best spots to watch the sunset near me",
@@ -707,16 +929,22 @@
       "position": 9
     },
     {
-      "query": "best sunset spot near me",
+      "query": "best sunset view near me",
       "clicks": 0,
       "impressions": 1,
-      "position": 10
+      "position": 11
     },
     {
       "query": "best sunset viewing near me",
       "clicks": 0,
       "impressions": 1,
       "position": 5
+    },
+    {
+      "query": "best tourist spot in davao",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 64
     },
     {
       "query": "bilar man made forest",
@@ -727,8 +955,8 @@
     {
       "query": "bilar man-made forest",
       "clicks": 0,
-      "impressions": 4,
-      "position": 24.25
+      "impressions": 3,
+      "position": 20.333333333333332
     },
     {
       "query": "binondo",
@@ -753,12 +981,6 @@
       "clicks": 0,
       "impressions": 2,
       "position": 93.5
-    },
-    {
-      "query": "biztonság",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 2
     },
     {
       "query": "black island cave coron",
@@ -787,20 +1009,14 @@
     {
       "query": "bolao cold spring",
       "clicks": 0,
-      "impressions": 15,
-      "position": 11.466666666666667
-    },
-    {
-      "query": "bolao cold spring cdo",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 12
+      "impressions": 21,
+      "position": 11.142857142857142
     },
     {
       "query": "bolao cold spring entrance fee",
       "clicks": 0,
-      "impressions": 24,
-      "position": 9.416666666666666
+      "impressions": 25,
+      "position": 9.56
     },
     {
       "query": "bolao cold spring photos",
@@ -811,8 +1027,8 @@
     {
       "query": "bolao spring",
       "clicks": 0,
-      "impressions": 2,
-      "position": 12.5
+      "impressions": 3,
+      "position": 12.333333333333334
     },
     {
       "query": "bolao spring resort",
@@ -825,6 +1041,12 @@
       "clicks": 0,
       "impressions": 1,
       "position": 52
+    },
+    {
+      "query": "bolinao beach pangasinan",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
     },
     {
       "query": "bolinao lighthouse entrance fee",
@@ -847,14 +1069,14 @@
     {
       "query": "bolinao patar beach",
       "clicks": 0,
-      "impressions": 7,
-      "position": 33.42857142857143
+      "impressions": 10,
+      "position": 25.9
     },
     {
-      "query": "bolinao to patar",
+      "query": "bontongon impasugong bukidnon",
       "clicks": 0,
       "impressions": 1,
-      "position": 20
+      "position": 35
     },
     {
       "query": "borawan beach padre burgos quezon",
@@ -881,22 +1103,28 @@
       "position": 15.6
     },
     {
+      "query": "budget details",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
       "query": "bulao cold spring",
       "clicks": 0,
-      "impressions": 11,
-      "position": 12.363636363636363
+      "impressions": 7,
+      "position": 12
     },
     {
       "query": "burnay",
       "clicks": 0,
-      "impressions": 1,
-      "position": 98
+      "impressions": 2,
+      "position": 80.5
     },
     {
       "query": "burnham park to ili likha artist village",
       "clicks": 0,
-      "impressions": 2,
-      "position": 10.5
+      "impressions": 1,
+      "position": 11
     },
     {
       "query": "busuanga safari",
@@ -944,13 +1172,7 @@
       "query": "calicoan",
       "clicks": 0,
       "impressions": 2,
-      "position": 21.5
-    },
-    {
-      "query": "calicoan guiuan",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 32
+      "position": 17.5
     },
     {
       "query": "calicoan island",
@@ -971,28 +1193,16 @@
       "position": 13
     },
     {
-      "query": "calle katorse",
+      "query": "calidro events place",
       "clicks": 0,
       "impressions": 1,
-      "position": 49
+      "position": 30
     },
     {
       "query": "calle real",
       "clicks": 0,
-      "impressions": 32,
-      "position": 10.34375
-    },
-    {
-      "query": "calle real 26",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 38
-    },
-    {
-      "query": "calle real acueducto",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 22
+      "impressions": 34,
+      "position": 10.264705882352942
     },
     {
       "query": "calle real business center",
@@ -1003,14 +1213,26 @@
     {
       "query": "calle real iloilo",
       "clicks": 0,
-      "impressions": 7,
-      "position": 13.714285714285714
+      "impressions": 18,
+      "position": 14.055555555555555
     },
     {
       "query": "calle real iloilo city",
       "clicks": 0,
-      "impressions": 2,
-      "position": 11
+      "impressions": 7,
+      "position": 10.714285714285714
+    },
+    {
+      "query": "calle real iloilo direction",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 8
+    },
+    {
+      "query": "cambugahay falls",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
     },
     {
       "query": "camiguin ardent hot spring",
@@ -1027,14 +1249,44 @@
     {
       "query": "camiguin hot spring",
       "clicks": 0,
-      "impressions": 1,
-      "position": 22
+      "impressions": 2,
+      "position": 11.5
     },
     {
-      "query": "camiguin mantigue island",
+      "query": "camiguin katibawasan falls",
       "clicks": 0,
       "impressions": 1,
-      "position": 32
+      "position": 12
+    },
+    {
+      "query": "camina balay na bato entrance fee",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 61
+    },
+    {
+      "query": "camina balay nga bato entrance fee",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 33
+    },
+    {
+      "query": "camiña balay nga bato",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 29.5
+    },
+    {
+      "query": "camiña balay nga bato menu",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 42.5
+    },
+    {
+      "query": "camiña balay nga bato reviews",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 56
     },
     {
       "query": "camotes island",
@@ -1051,8 +1303,20 @@
     {
       "query": "camp john hay to dragon treasure castle",
       "clicks": 0,
-      "impressions": 6,
-      "position": 8.5
+      "impressions": 7,
+      "position": 9.142857142857142
+    },
+    {
+      "query": "campuestohan highland resort entrance fee",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 11.428571428571429
+    },
+    {
+      "query": "campuestohan highland resort rates",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 25
     },
     {
       "query": "can u swim",
@@ -1067,6 +1331,18 @@
       "position": 24.6
     },
     {
+      "query": "can umantad falls bohol",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 48
+    },
+    {
+      "query": "can umantad falls candijay bohol",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 38
+    },
+    {
       "query": "can umantad falls in bohol",
       "clicks": 0,
       "impressions": 1,
@@ -1075,8 +1351,8 @@
     {
       "query": "can-umantad falls",
       "clicks": 0,
-      "impressions": 1,
-      "position": 9
+      "impressions": 2,
+      "position": 11.5
     },
     {
       "query": "can-umantad falls bohol",
@@ -1103,16 +1379,16 @@
       "position": 8
     },
     {
-      "query": "canhugas nature park",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 12.5
-    },
-    {
-      "query": "canhugas nature park hernani eastern samar",
+      "query": "cancalanog falls in alegria cebu",
       "clicks": 0,
       "impressions": 1,
-      "position": 11
+      "position": 63
+    },
+    {
+      "query": "canhugas nature park",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 11.5
     },
     {
       "query": "canhugas nature park photos",
@@ -1127,22 +1403,22 @@
       "position": 11
     },
     {
-      "query": "canigao island entrance fee",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 6
-    },
-    {
       "query": "canopy walk el nido",
       "clicks": 0,
-      "impressions": 3,
-      "position": 58.333333333333336
+      "impressions": 10,
+      "position": 31.8
     },
     {
       "query": "canopy walk el nido price",
       "clicks": 0,
       "impressions": 1,
       "position": 12
+    },
+    {
+      "query": "canopy walk palawan",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6
     },
     {
       "query": "cantingas river",
@@ -1177,11 +1453,17 @@
     {
       "query": "cdo to amorap",
       "clicks": 0,
-      "impressions": 3,
-      "position": 8
+      "impressions": 5,
+      "position": 8.4
     },
     {
       "query": "cebu date",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "query": "cheap date spots in cebu",
       "clicks": 0,
       "impressions": 1,
       "position": 12
@@ -1195,8 +1477,8 @@
     {
       "query": "cloud 9 360 view entrance fee",
       "clicks": 0,
-      "impressions": 15,
-      "position": 9.333333333333334
+      "impressions": 17,
+      "position": 9.117647058823529
     },
     {
       "query": "cloud 9 antipolo",
@@ -1207,337 +1489,55 @@
     {
       "query": "cloud 9 antipolo entrance fee",
       "clicks": 0,
-      "impressions": 8,
-      "position": 12.375
+      "impressions": 11,
+      "position": 16.636363636363637
     },
     {
       "query": "cloud 9 antipolo entrance fee 2026",
       "clicks": 0,
-      "impressions": 44,
-      "position": 9.477272727272727
+      "impressions": 58,
+      "position": 10
     },
     {
       "query": "cloud 9 antipolo hanging bridge",
       "clicks": 0,
-      "impressions": 5,
-      "position": 12.8
-    },
-    {
-      "query": "cloud 9 bridge",
-      "clicks": 0,
-      "impressions": 6,
-      "position": 10.166666666666666
-    },
-    {
-      "query": "cloud 9 bridge antipolo",
-      "clicks": 0,
-      "impressions": 5,
-      "position": 11.2
-    },
-    {
-      "query": "cloud 9 entrance fee",
-      "clicks": 0,
-      "impressions": 11,
-      "position": 9.090909090909092
-    },
-    {
-      "query": "cloud 9 hanging bridge",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 11.5
-    },
-    {
-      "query": "cloud 9 hanging bridge antipolo",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 10
-    },
-    {
-      "query": "cloud 9 hanging bridge entrance fee",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 10.5
-    },
-    {
-      "query": "cloud9 antipolo entrance fee",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 49.5
-    },
-    {
-      "query": "cold spring in cagayan de oro",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 20
-    },
-    {
-      "query": "colors of stobosa",
-      "clicks": 0,
-      "impressions": 3,
-      "position": 15.333333333333334
-    },
-    {
-      "query": "commando beach",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 11
-    },
-    {
-      "query": "communal ranch",
-      "clicks": 0,
-      "impressions": 4,
-      "position": 26.75
-    },
-    {
-      "query": "communal ranch bukidnon",
-      "clicks": 0,
-      "impressions": 11,
-      "position": 14.545454545454545
-    },
-    {
-      "query": "communal ranch entrance fee",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 4.5
-    },
-    {
-      "query": "communal ranch horseback riding price",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 4
-    },
-    {
-      "query": "communal ranch impasug-ong bukidnon",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 13
-    },
-    {
-      "query": "communal ranch impasugong",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 9.5
-    },
-    {
-      "query": "communal ranch in bukidnon",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 11
-    },
-    {
-      "query": "cordova 10k roses",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 10
-    },
-    {
-      "query": "coron island kayangan lake",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 71
-    },
-    {
-      "query": "coron kayangan lake",
-      "clicks": 0,
-      "impressions": 5,
-      "position": 58.4
-    },
-    {
-      "query": "coron nightlife",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 64
-    },
-    {
-      "query": "coron safari park",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 71
-    },
-    {
-      "query": "current entrance fees",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 5
-    },
-    {
-      "query": "dahican beach",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 45
-    },
-    {
-      "query": "dahican beach davao",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 48
-    },
-    {
-      "query": "dahican beach mati",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 39
-    },
-    {
-      "query": "dahican mati",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 63
-    },
-    {
-      "query": "danao lake polangui",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 9
-    },
-    {
-      "query": "daranak falls entrance fee",
-      "clicks": 0,
-      "impressions": 4,
-      "position": 11.75
-    },
-    {
-      "query": "daranak falls location",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 47
-    },
-    {
-      "query": "date activities in manila",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 65.5
-    },
-    {
-      "query": "date ideas manila",
-      "clicks": 0,
-      "impressions": 3,
-      "position": 74.66666666666667
-    },
-    {
-      "query": "date ideas metro manila",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 47
-    },
-    {
-      "query": "date ideas quezon city",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 22
-    },
-    {
-      "query": "date in manila",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 11
-    },
-    {
-      "query": "date places manila",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
-    },
-    {
-      "query": "date places quezon city",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 12
-    },
-    {
-      "query": "date spot",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 9
-    },
-    {
-      "query": "date spot near me",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 7
-    },
-    {
-      "query": "date spots in cebu",
-      "clicks": 0,
       "impressions": 3,
       "position": 10.666666666666666
-    },
-    {
-      "query": "date spots in manila",
-      "clicks": 0,
-      "impressions": 3,
-      "position": 51.666666666666664
-    },
-    {
-      "query": "date spots in qc",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 9.5
-    },
-    {
-      "query": "date spots in quezon city",
-      "clicks": 0,
-      "impressions": 3,
-      "position": 17.333333333333332
-    },
-    {
-      "query": "dating place in cebu",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 22.5
-    },
-    {
-      "query": "dating places",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 10
-    },
-    {
-      "query": "dating spot near me",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 8
-    },
-    {
-      "query": "dating spots",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 10
     }
   ],
   "guides": [
     {
       "slug": "museums-in-metro-manila",
       "category": "museum",
-      "impressions": 67,
-      "clicks": 0
-    },
-    {
-      "slug": "things-to-do-in-palawan",
-      "impressions": 49,
-      "clicks": 0
-    },
-    {
-      "slug": "is-the-philippines-safe",
-      "impressions": 35,
+      "impressions": 88,
       "clicks": 0
     },
     {
       "slug": "date-places-in-metro-manila",
       "goodFor": "date",
-      "impressions": 19,
+      "impressions": 62,
+      "clicks": 0
+    },
+    {
+      "slug": "is-the-philippines-safe",
+      "impressions": 62,
+      "clicks": 0
+    },
+    {
+      "slug": "things-to-do-in-palawan",
+      "impressions": 58,
+      "clicks": 0
+    },
+    {
+      "slug": "date-spots-in-cebu-city",
+      "goodFor": "date",
+      "impressions": 17,
       "clicks": 0
     },
     {
       "slug": "historical-places-in-metro-manila",
       "category": "heritage",
-      "impressions": 18,
-      "clicks": 0
-    },
-    {
-      "slug": "date-spots-in-baguio",
-      "goodFor": "date",
-      "impressions": 15,
+      "impressions": 14,
       "clicks": 0
     },
     {
@@ -1547,44 +1547,55 @@
       "clicks": 1
     },
     {
-      "slug": "food-trip-in-baguio",
-      "goodFor": "food-trip",
-      "impressions": 11,
-      "clicks": 0
-    },
-    {
-      "slug": "date-spots-in-cebu-city",
+      "slug": "date-spots-in-baguio",
       "goodFor": "date",
-      "impressions": 7,
-      "clicks": 0
-    },
-    {
-      "slug": "family-friendly-places-in-baguio",
-      "goodFor": "family",
-      "impressions": 7,
-      "clicks": 0
-    },
-    {
-      "slug": "barkada-hangouts-in-makati",
-      "goodFor": "barkada",
-      "impressions": 6,
+      "impressions": 13,
       "clicks": 0
     },
     {
       "slug": "family-friendly-places-in-quezon-city",
       "goodFor": "family",
-      "impressions": 5,
+      "impressions": 11,
+      "clicks": 1
+    },
+    {
+      "slug": "family-friendly-places-in-baguio",
+      "goodFor": "family",
+      "impressions": 10,
+      "clicks": 0
+    },
+    {
+      "slug": "barkada-hangouts-in-makati",
+      "goodFor": "barkada",
+      "impressions": 8,
+      "clicks": 0
+    },
+    {
+      "slug": "food-trip-in-baguio",
+      "goodFor": "food-trip",
+      "impressions": 8,
       "clicks": 0
     },
     {
       "slug": "barkada-hangout-in-manila",
       "goodFor": "barkada",
-      "impressions": 2,
+      "impressions": 3,
       "clicks": 0
     },
     {
-      "slug": "heritage-sites-in-manila",
-      "category": "heritage",
+      "slug": "food-trip-in-metro-manila",
+      "goodFor": "food-trip",
+      "impressions": 1,
+      "clicks": 0
+    },
+    {
+      "slug": "ethical-wildlife-encounters-philippines",
+      "impressions": 1,
+      "clicks": 0
+    },
+    {
+      "slug": "family-friendly-places-in-metro-manila",
+      "goodFor": "family",
       "impressions": 1,
       "clicks": 0
     },
@@ -1633,6 +1644,12 @@
     {
       "slug": "nightlife-in-makati",
       "category": "nightlife",
+      "impressions": 0,
+      "clicks": 0
+    },
+    {
+      "slug": "heritage-sites-in-manila",
+      "category": "heritage",
       "impressions": 0,
       "clicks": 0
     },
@@ -1758,19 +1775,8 @@
       "clicks": 0
     },
     {
-      "slug": "food-trip-in-metro-manila",
-      "goodFor": "food-trip",
-      "impressions": 0,
-      "clicks": 0
-    },
-    {
       "slug": "date-spots-in-manila",
       "goodFor": "date",
-      "impressions": 0,
-      "clicks": 0
-    },
-    {
-      "slug": "ethical-wildlife-encounters-philippines",
       "impressions": 0,
       "clicks": 0
     },
@@ -1794,12 +1800,6 @@
     },
     {
       "slug": "family-friendly-places-in-tagaytay",
-      "goodFor": "family",
-      "impressions": 0,
-      "clicks": 0
-    },
-    {
-      "slug": "family-friendly-places-in-metro-manila",
       "goodFor": "family",
       "impressions": 0,
       "clicks": 0
