@@ -1,43 +1,5 @@
 [
   {
-    "title": "windy",
-    "traffic": 500,
-    "date": "2026-10-18",
-    "intents": [
-      "rainy-day",
-      "cafe",
-      "mall",
-      "cinema",
-      "museum"
-    ],
-    "areaSlug": null
-  },
-  {
-    "title": "real betis vs fc barcelona standings",
-    "traffic": 200,
-    "date": "2026-10-18",
-    "intents": [
-      "rainy-day",
-      "cafe",
-      "mall",
-      "cinema",
-      "museum"
-    ],
-    "areaSlug": null
-  },
-  {
-    "title": "masskara festival",
-    "traffic": 200,
-    "date": "2026-10-18",
-    "intents": [
-      "activity",
-      "nightlife",
-      "mall",
-      "food-trip"
-    ],
-    "areaSlug": null
-  },
-  {
     "title": "regine velasquez retirement signature songs",
     "traffic": 100,
     "date": "2026-10-20",
@@ -610,6 +572,40 @@
     "title": "spikers turf",
     "traffic": 100,
     "date": "2026-11-29",
+    "intents": [],
+    "areaSlug": "manila"
+  },
+  {
+    "title": "pagasa weather forecast lpa itcz",
+    "traffic": 100,
+    "date": "2026-12-03",
+    "intents": [
+      "rainy-day",
+      "cafe",
+      "mall",
+      "cinema",
+      "museum"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "chinese new year 2027",
+    "traffic": 100,
+    "date": "2026-12-03",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "us embassy manila",
+    "traffic": 200,
+    "date": "2026-12-03",
     "intents": [],
     "areaSlug": "manila"
   }

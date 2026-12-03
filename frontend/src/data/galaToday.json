@@ -1,5 +1,63 @@
 [
  {
+  "slug": "things-to-do-in-metro-manila-day-plan",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T08:30:01.079Z",
+  "format": "pov",
+  "sticker": "POV",
+  "title": "Things to do in Metro Manila: Your One-Day Plan",
+  "hook": "You wanted a productive Thursday, but somehow ended up chasing history, science, and a vintage airport tower.",
+  "body": "Turn your day into an urban tour. Begin at the Intramuros comeback story, where the massive pipe organ still echoes through the nave. Next, head to BGC to run through five galleries and test over 250 interactive exhibits that make physics feel like a game. Cap the night by eating dinner inside a 1937 Art Deco airport control tower. It is the kind of schedule that makes a regular weekday feel like a genuine adventure. Go out and claim your city today!",
+  "meme": {
+   "top": "POV: You promised the group chat a productive Thursday.",
+   "bottom": "And somehow we are eating dinner at an airport."
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Metro Manila",
+   "query": "things to do in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "manila-cathedral",
+  "picks": [
+   {
+    "slug": "manila-cathedral",
+    "name": "Manila Cathedral",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/manila-cathedral",
+    "why": "Step inside to see the glowing stained-glass windows and the massive pipe organ in the heart of Intramuros.",
+    "budgetMin": 0
+   },
+   {
+    "slug": "the-mind-museum",
+    "name": "The Mind Museum",
+    "city": "Taguig",
+    "canonicalPath": "/places/taguig/the-mind-museum",
+    "why": "Explore over 250 interactive exhibits across five galleries that turn basic science into a game.",
+    "budgetMin": 625
+   },
+   {
+    "slug": "blackbird-at-the-nielson-tower",
+    "name": "Blackbird at the Nielson Tower",
+    "city": "Makati",
+    "canonicalPath": "/places/makati/blackbird-at-the-nielson-tower",
+    "why": "Dine inside the 1937 Art Deco Nielson Tower, which served as the city’s first commercial airport terminal.",
+    "budgetMin": 1500
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
   "slug": "family-day-out-metro-manila-tiers",
   "date": "2026-11-27",
   "publishedAt": "2026-11-27T04:43:30.588Z",
