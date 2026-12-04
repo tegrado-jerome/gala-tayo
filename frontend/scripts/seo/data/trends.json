@@ -608,5 +608,21 @@
     "date": "2026-12-03",
     "intents": [],
     "areaSlug": "manila"
+  },
+  {
+    "title": "shuvee etrata",
+    "traffic": 200,
+    "date": "2026-12-04",
+    "intents": [
+      "date"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "north greenhills subdivision",
+    "traffic": 200,
+    "date": "2026-12-04",
+    "intents": [],
+    "areaSlug": "san-juan"
   }
 ]
