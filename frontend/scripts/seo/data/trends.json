@@ -1,28 +1,5 @@
 [
   {
-    "title": "regine velasquez retirement signature songs",
-    "traffic": 100,
-    "date": "2026-10-20",
-    "intents": [
-      "activity",
-      "nightlife",
-      "mall",
-      "food-trip"
-    ],
-    "areaSlug": null
-  },
-  {
-    "title": "capital1 solar spikers",
-    "traffic": 100,
-    "date": "2026-10-20",
-    "intents": [
-      "food",
-      "food-trip",
-      "cafe"
-    ],
-    "areaSlug": null
-  },
-  {
     "title": "currently",
     "traffic": 200,
     "date": "2026-10-21",
@@ -624,5 +601,28 @@
     "date": "2026-12-04",
     "intents": [],
     "areaSlug": "san-juan"
+  },
+  {
+    "title": "black clover season 2 episode 10",
+    "traffic": 200,
+    "date": "2026-12-05",
+    "intents": [
+      "date"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "epic games",
+    "traffic": 500,
+    "date": "2026-12-05",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
   }
 ]
