@@ -1,5 +1,63 @@
 [
  {
+  "slug": "things-to-do-in-batanes-this-weekend",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-06T08:30:01.386Z",
+  "format": "pov",
+  "sticker": "POV",
+  "title": "Things to Do in Batanes This Weekend: 3 Stops",
+  "hook": "Rolling green hills, an unmanned coffee store, and a sunset tower waiting for you!",
+  "body": "Sunday calls for rolling green hills and ocean air. Watch horses and carabaos graze right above the Pacific at Racuh a Payaman. Drop by Ivana to pay into a box for coffee with zero cashiers around. Then climb the spiral staircase of Basco Lighthouse to catch the sky turning orange over Mount Iraya. Grab your jacket and start moving today!",
+  "meme": {
+   "top": "POV: you visit Marlboro Country on Sunday",
+   "bottom": "and grazing cows judge your camera poses on the cliff"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Batanes this weekend",
+   "query": "things to do in Batanes this weekend",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Batanes",
+  "leadSlug": "marlboro-country-racuh-a-payaman-batanes",
+  "picks": [
+   {
+    "slug": "marlboro-country-racuh-a-payaman-batanes",
+    "name": "Marlboro Country (Racuh a Payaman)",
+    "city": "Mahatao",
+    "canonicalPath": "/places/mahatao/marlboro-country-racuh-a-payaman-batanes",
+    "why": "Cows and horses graze above sea cliffs while Tayid Lighthouse watches from a nearby hill!",
+    "budgetMin": 0
+   },
+   {
+    "slug": "honesty-coffee-shop-ivana",
+    "name": "Honesty Coffee Shop",
+    "city": "Ivana",
+    "canonicalPath": "/places/ivana/honesty-coffee-shop-ivana",
+    "why": "No cashier since 1995! Pick your coffee and drop your money into the box on pure trust.",
+    "budgetMin": null
+   },
+   {
+    "slug": "basco-lighthouse-naidi-hills-basco",
+    "name": "Basco Lighthouse (Naidi Hills)",
+    "city": "Basco",
+    "canonicalPath": "/places/basco/basco-lighthouse-naidi-hills-basco",
+    "why": "Climb the spiral staircase to the fifth-floor deck for the best sunset seat in Batanes!",
+    "budgetMin": 0
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "weekend-albay-main-character-moments",
   "date": "2026-12-06",
   "publishedAt": "2026-12-05T22:30:00.881Z",
