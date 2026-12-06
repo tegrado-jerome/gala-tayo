@@ -1,5 +1,63 @@
 [
  {
+  "slug": "weekend-albay-main-character-moments",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T22:30:00.881Z",
+  "format": "main-character",
+  "sticker": "Main Character Moments",
+  "title": "Main character things to do in Albay this weekend",
+  "hook": "Step into your own movie frame with volcano backdrops, 1724 ruins, and glassy lake reflections!",
+  "body": "Today is your cinematic Sunday. Pose by the lone 1724 belfry of Cagsawa Ruins where Mayon Volcano towers behind the stone. Then glide across glassy water on a bamboo raft at Sumlang Lake while catching mirror volcano reflections. Wrap up at Daraga Church on its hilltop, admiring Baroque carvings made from volcanic stone. Put down your phone script and start your Albay adventure today!",
+  "meme": {
+   "top": "Staring at the 1724 Cagsawa belfry",
+   "bottom": "Waiting for my dramatic movie score to kick in"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Albay this weekend",
+   "query": "things to do in Albay this weekend",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Albay",
+  "leadSlug": "cagsawa-ruins-daraga",
+  "picks": [
+   {
+    "slug": "cagsawa-ruins-daraga",
+    "name": "Cagsawa Ruins and Mayon ATV Tours",
+    "city": "Daraga",
+    "canonicalPath": "/places/daraga/cagsawa-ruins-daraga",
+    "why": "Standing before the lone 1724 belfry while Mayon rises behind you like a grand movie set.",
+    "budgetMin": 50
+   },
+   {
+    "slug": "sumlang-lake-camalig",
+    "name": "Sumlang Lake",
+    "city": "Legazpi",
+    "canonicalPath": "/places/legazpi/sumlang-lake-camalig",
+    "why": "Drifting across glassy water on a bamboo raft with Mayon reflecting beneath you in slow motion.",
+    "budgetMin": 50
+   },
+   {
+    "slug": "daraga-church-albay",
+    "name": "Daraga Church",
+    "city": "Daraga",
+    "canonicalPath": "/places/daraga/daraga-church-albay",
+    "why": "Standing on a breezy 1773 hilltop against volcanic stone Baroque carvings with sea views.",
+    "budgetMin": 0
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 8,
+   "accuracy": 10,
+   "natural": 8,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "things-to-do-in-metro-manila-day-plan",
   "date": "2026-12-03",
   "publishedAt": "2026-12-03T08:30:01.079Z",
