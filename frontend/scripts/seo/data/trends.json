@@ -1,18 +1,5 @@
 [
   {
-    "title": "weather forecast typhoon philippines",
-    "traffic": 500,
-    "date": "2026-10-22",
-    "intents": [
-      "rainy-day",
-      "cafe",
-      "mall",
-      "cinema",
-      "museum"
-    ],
-    "areaSlug": null
-  },
-  {
     "title": "bagyo",
     "traffic": 100,
     "date": "2026-10-24",
@@ -603,6 +590,20 @@
     "title": "december 7 holiday",
     "traffic": 5000,
     "date": "2026-12-06",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "quentin grimes",
+    "traffic": 1000,
+    "date": "2026-12-07",
     "intents": [
       "family",
       "barkada",

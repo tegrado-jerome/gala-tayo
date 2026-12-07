@@ -1,5 +1,66 @@
 [
  {
+  "slug": "history-trip-manila-heritage-walk",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-06T22:30:01.816Z",
+  "format": "tier-list",
+  "sticker": "Tier List",
+  "title": "History Trip in Metro Manila: The Official Tier List",
+  "hook": "Skip the dusty textbook and walk straight into these stories instead.",
+  "body": "Metro Manila is an open-air classroom without the pop quizzes or chalk dust. Wander under a giant glass dome, pace stone walls where history happened, or visit a metal church that tricks the eye. These spots turn static dates into a vibe you can actually touch. Silence the group chat, lace up your sneakers, and start this walking tour today. History is waiting and the snack stops in Intramuros are calling.",
+  "meme": {
+   "top": "History class was just a warm-up.",
+   "bottom": "The architecture is definitely judging your outfit."
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "history trip in Metro Manila",
+   "query": "history trip in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "national-museum-of-natural-history",
+  "picks": [
+   {
+    "slug": "national-museum-of-natural-history",
+    "name": "National Museum of Natural History",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/national-museum-of-natural-history",
+    "why": "A giant Tree of Life under a glass dome. It feels like stepping into a sci-fi set.",
+    "budgetMin": 0,
+    "tier": "S"
+   },
+   {
+    "slug": "fort-santiago",
+    "name": "Fort Santiago",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/fort-santiago",
+    "why": "Walk the Baluarte de Santa Barbara for river views and see the historic dungeons.",
+    "budgetMin": 75,
+    "tier": "A"
+   },
+   {
+    "slug": "san-sebastian-basilica",
+    "name": "San Sebastian Basilica",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/san-sebastian-basilica",
+    "why": "The only all-steel church in the country. Tapping the metal walls proves it is not stone.",
+    "budgetMin": 0,
+    "tier": "B"
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
   "slug": "things-to-do-in-batanes-this-weekend",
   "date": "2026-12-06",
   "publishedAt": "2026-12-06T08:30:01.386Z",
