@@ -613,5 +613,12 @@
       "free"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "aiko melendez",
+    "traffic": 1000,
+    "date": "2026-12-08",
+    "intents": [],
+    "areaSlug": "quezon-city"
   }
 ]
