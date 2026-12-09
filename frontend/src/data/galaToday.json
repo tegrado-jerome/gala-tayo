@@ -1,5 +1,117 @@
 [
  {
+  "slug": "group-day-out-metro-manila-budget",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-09T22:30:01.411Z",
+  "format": "budget-challenge",
+  "sticker": "₱300 Challenge",
+  "title": "₱300 Group Day Out in Metro Manila: ₱220 Spent",
+  "hook": "We gave the squad a ₱300 budget for Manila. We hit three iconic spots, spent ₱220, and still kept ₱80!",
+  "body": "Who said a group outing has to break the bank? We started with ₱300 each. Morning kicked off under the big trees of the 33-hectare La Mesa Eco Park for just ₱20. Next, we explored the creative studios of Escolta's 1928 First United Building for zero pesos. We wrapped up browsing vintage finds and record stores at Cubao Expo from ₱200. Total damage: ₱220, leaving ₱80 in pocket. Call the crew and head out today!",
+  "meme": {
+   "top": "Entering a 33-hectare forest for ₱20",
+   "bottom": "The group chat suddenly believes in budgeting"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "group day out in Metro Manila",
+   "query": "group day out in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "la-mesa-eco-park",
+  "picks": [
+   {
+    "slug": "la-mesa-eco-park",
+    "name": "La Mesa Eco Park",
+    "city": "Quezon City",
+    "canonicalPath": "/places/quezon-city/la-mesa-eco-park",
+    "why": "A 33-hectare forest walk for just ₱20. That is less than a single bottled iced tea!",
+    "budgetMin": 20
+   },
+   {
+    "slug": "first-united-building",
+    "name": "First United Building",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/first-united-building",
+    "why": "Browse 1928 Escolta architecture and the Hub: Make Lab for exactly zero pesos.",
+    "budgetMin": 0
+   },
+   {
+    "slug": "cubao-expo",
+    "name": "Cubao Expo",
+    "city": "Quezon City",
+    "canonicalPath": "/places/quezon-city/cubao-expo",
+    "why": "Vintage shops and record stores starting at ₱200. Cool hangout energy without mall prices.",
+    "budgetMin": 200
+   }
+  ],
+  "budget": {
+   "cap": 300,
+   "total": 220
+  },
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
+  "slug": "metro-manila-photo-spot-winners",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-09T07:25:47.221Z",
+  "format": "gem-vs-famous",
+  "sticker": "Hidden Gem vs The Famous One",
+  "title": "Metro Manila photo spots: 2 pro-level backgrounds",
+  "hook": "Ditch the selfie stick at home; these spots do all the heavy lifting for your feed.",
+  "body": "Everyone hits the same stone walls in Intramuros for the clout, and yes, it is a whole walled city that looks good from every angle. But keep scrolling to find the real MVP of Manila’s skyline. One offers centuries of history for your grid, and the other is a restored Art Deco dream that looks like it stepped out of a movie set. Grab your portable charger and pick a lane, because your camera roll is about to get very busy today.",
+  "meme": {
+   "top": "Your IG grid after visiting Intramuros.",
+   "bottom": "It is not just walls, it is my entire personality now."
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "Metro Manila photo spots",
+   "query": "Metro Manila photo spots",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "intramuros",
+  "picks": [
+   {
+    "slug": "intramuros",
+    "name": "Intramuros",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/intramuros",
+    "why": "The heart of Spanish Manila with thick stone walls that make every shot look like a period drama.",
+    "budgetMin": 0
+   },
+   {
+    "slug": "metropolitan-theater",
+    "name": "Metropolitan Theater",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/metropolitan-theater",
+    "why": "An Art Deco queen with a stained-glass marquee that puts every modern building to shame.",
+    "budgetMin": 0
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
   "slug": "history-trip-manila-heritage-walk",
   "date": "2026-12-07",
   "publishedAt": "2026-12-06T22:30:01.816Z",

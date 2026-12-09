@@ -1,18 +1,5 @@
 [
   {
-    "title": "bagyo",
-    "traffic": 100,
-    "date": "2026-10-24",
-    "intents": [
-      "rainy-day",
-      "cafe",
-      "mall",
-      "cinema",
-      "museum"
-    ],
-    "areaSlug": null
-  },
-  {
     "title": "november holidays",
     "traffic": 200,
     "date": "2026-10-27",
@@ -620,5 +607,25 @@
     "date": "2026-12-08",
     "intents": [],
     "areaSlug": "quezon-city"
+  },
+  {
+    "title": "anna leigh waters",
+    "traffic": 100,
+    "date": "2026-12-09",
+    "intents": [],
+    "areaSlug": "manila"
+  },
+  {
+    "title": "shopping mall",
+    "traffic": 500,
+    "date": "2026-12-09",
+    "intents": [
+      "activity",
+      "nightlife",
+      "mall",
+      "food-trip",
+      "date"
+    ],
+    "areaSlug": null
   }
 ]
