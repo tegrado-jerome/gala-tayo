@@ -627,5 +627,19 @@
       "date"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "kbl",
+    "traffic": 200,
+    "date": "2026-12-10",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
   }
 ]
