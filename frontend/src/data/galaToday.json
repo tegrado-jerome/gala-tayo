@@ -1,5 +1,66 @@
 [
  {
+  "slug": "makati-date-ideas-in-metro-manila",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-10T22:30:01.756Z",
+  "format": "24-hours",
+  "sticker": "24 Hours in Metro Manila",
+  "title": "24-Hour date ideas in Metro Manila for two",
+  "hook": "Walk old airport runways by morning, study sixty tiny dioramas by lunch, and land a Michelin-starred dinner tonight!",
+  "body": "Start your Friday date plan under shady trees at Ayala Triangle Gardens, right where Manila prewar airport runways once ran. By afternoon, duck into Ayala Museum to trace Philippine history through sixty detailed dioramas. Wrap up the day at The Alley at Karrivin, where Toyo Eatery turns local soy sauce, vinegar, and fish sauce into a one-Michelin-star feast. Metro Manila dates do not need endless group chat debates. Head out today!",
+  "meme": {
+   "top": "Strolling casually across the old airport runway",
+   "bottom": "Pretending we planned this whole weekend date"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "date ideas in Metro Manila",
+   "query": "date ideas in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "toyo-eatery",
+  "picks": [
+   {
+    "slug": "ayala-triangle-gardens",
+    "name": "Ayala Triangle Gardens",
+    "city": "Makati",
+    "canonicalPath": "/places/makati/ayala-triangle-gardens",
+    "why": "Stroll under shady trees right along the old Nielson Field prewar airport runways.",
+    "budgetMin": 0,
+    "time": "10 AM"
+   },
+   {
+    "slug": "ayala-museum",
+    "name": "Ayala Museum",
+    "city": "Makati",
+    "canonicalPath": "/places/makati/ayala-museum",
+    "why": "Cool off indoors while inspecting sixty tiny diorama worlds of Philippine history.",
+    "budgetMin": 450,
+    "time": "2 PM"
+   },
+   {
+    "slug": "toyo-eatery",
+    "name": "Toyo Eatery",
+    "city": "Makati",
+    "canonicalPath": "/places/makati/toyo-eatery",
+    "why": "One Michelin star where house-fermented toyo, suka and patis turn into dinner magic.",
+    "budgetMin": 2500,
+    "time": "7 PM"
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 9,
+   "natural": 8,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "group-day-out-metro-manila-budget",
   "date": "2026-12-10",
   "publishedAt": "2026-12-09T22:30:01.411Z",
