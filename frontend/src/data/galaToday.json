@@ -1,5 +1,69 @@
 [
  {
+  "slug": "western-visayas-weekend-starter-pack",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-11T22:30:01.633Z",
+  "format": "starter-pack",
+  "sticker": "Starter Pack",
+  "title": "Easy things to do in Western Visayas this weekend",
+  "hook": "Sweet mangoes, island coves, and 10 km of river walkways: your Saturday escape across Western Visayas starts now!",
+  "body": "Pack up for a Saturday escape across Western Visayas! Catch a bangka at Alubihod Beach in Guimaras to explore Ave Maria Islet and Baras Cave while snacking on sweet mangoes. Back in Iloilo, admire restored American-era facades along J.M. Basa Street in Calle Real. Wrap up the day along the Iloilo River Esplanade, watching the city skyline and sunset by the mangroves. Grab your weekend crew and head outside today!",
+  "meme": {
+   "top": "Telling everyone you need a quiet weekend",
+   "bottom": "Already on a boat to Ave Maria Islet"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Western Visayas this weekend",
+   "query": "things to do in Western Visayas this weekend",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Western Visayas",
+  "leadSlug": "guimaras-island-hopping-alubihod",
+  "picks": [
+   {
+    "slug": "guimaras-island-hopping-alubihod",
+    "name": "Guimaras Island Hopping (Alubihod Beach)",
+    "city": "Nueva Valencia",
+    "canonicalPath": "/places/nueva-valencia/guimaras-island-hopping-alubihod",
+    "why": "A quick boat ride to Ave Maria Islet and Baras Cave, plus sweet mangoes. Island escape unlocked!",
+    "budgetMin": 600
+   },
+   {
+    "slug": "calle-real-iloilo",
+    "name": "Calle Real (Iloilo Downtown Heritage District)",
+    "city": "Iloilo City",
+    "canonicalPath": "/places/iloilo-city/calle-real-iloilo",
+    "why": "Stroll J.M. Basa Street to spot restored American-era facades and peek into old-school bakeries.",
+    "budgetMin": 0
+   },
+   {
+    "slug": "iloilo-river-esplanade",
+    "name": "Iloilo River Esplanade",
+    "city": "Iloilo City",
+    "canonicalPath": "/places/iloilo-city/iloilo-river-esplanade",
+    "why": "About 10 km of riverside park that won a 2024 Asian Townscape Award. Catch the sunset by the mangroves!",
+    "budgetMin": 0
+   }
+  ],
+  "items": [
+   "A bag ready for sweet mangoes",
+   "Walking shoes for heritage streets",
+   "Sunglasses for the river sunset",
+   "Zero urge to check work emails"
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "makati-date-ideas-in-metro-manila",
   "date": "2026-12-11",
   "publishedAt": "2026-12-10T22:30:01.756Z",

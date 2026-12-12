@@ -1,19 +1,5 @@
 [
   {
-    "title": "november holidays",
-    "traffic": 200,
-    "date": "2026-10-27",
-    "intents": [
-      "family",
-      "barkada",
-      "date",
-      "hotel",
-      "activity",
-      "free"
-    ],
-    "areaSlug": null
-  },
-  {
     "title": "asean summit 2026 holiday",
     "traffic": 500,
     "date": "2026-10-28",
@@ -646,6 +632,20 @@
     "title": "pba schedule",
     "traffic": 500,
     "date": "2026-12-11",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "baylor scheierman",
+    "traffic": 2000,
+    "date": "2026-12-12",
     "intents": [
       "family",
       "barkada",
