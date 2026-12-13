@@ -1,19 +1,5 @@
 [
   {
-    "title": "asean summit 2026 holiday",
-    "traffic": 500,
-    "date": "2026-10-28",
-    "intents": [
-      "family",
-      "barkada",
-      "date",
-      "hotel",
-      "activity",
-      "free"
-    ],
-    "areaSlug": "pasay"
-  },
-  {
     "title": "philippine airlines asean summit flights",
     "traffic": 200,
     "date": "2026-11-01",

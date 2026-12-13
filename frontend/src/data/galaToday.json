@@ -1,5 +1,63 @@
 [
  {
+  "slug": "weekend-catanduanes-adventure-plan",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-12T22:30:01.262Z",
+  "format": "pov",
+  "sticker": "POV",
+  "title": "Things to do in Catanduanes this weekend: 3 wins",
+  "hook": "Trade the Sunday couch for cliffside cows, wild surf, and cold waterfall pools on Happy Island!",
+  "body": "Your Sunday deserves rolling green hills, wild waves, and cold freshwater dips. Start your morning walking the traverse trail at Binurong Point above the crashing Pacific. Head over to Puraran Beach to watch the Majestic barrels roll in over lunch, then cool off in the cascading pools of Maribina Falls just minutes from Virac. Grab your day pack and hit the road today!",
+  "meme": {
+   "top": "POV: you came to Catanduanes for the ocean",
+   "bottom": "and you are suddenly making friends with a cow"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Catanduanes this weekend",
+   "query": "things to do in Catanduanes this weekend",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Catanduanes",
+  "leadSlug": "binurong-point-baras",
+  "picks": [
+   {
+    "slug": "binurong-point-baras",
+    "name": "Binurong Point",
+    "city": "Baras, Catanduanes",
+    "canonicalPath": "/places/baras-catanduanes/binurong-point-baras",
+    "why": "A short hike leads to rolling green clifftops, grazing cows, and big Pacific waves crashing below!",
+    "budgetMin": 40
+   },
+   {
+    "slug": "puraran-beach-baras",
+    "name": "Puraran Beach (Majestic Puraran)",
+    "city": "Baras, Catanduanes",
+    "canonicalPath": "/places/baras-catanduanes/puraran-beach-baras",
+    "why": "Watch the massive Majestic waves roll in, swim the calm pools, and snack on fresh lobster by the beach.",
+    "budgetMin": null
+   },
+   {
+    "slug": "maribina-falls-bato-catanduanes",
+    "name": "Maribina Falls",
+    "city": "Bato, Catanduanes",
+    "canonicalPath": "/places/bato-catanduanes/maribina-falls-bato-catanduanes",
+    "why": "A quick series of cascading falls and clear, cold pools just minutes from Virac. Ideal Sunday cooldown!",
+    "budgetMin": null
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "western-visayas-weekend-starter-pack",
   "date": "2026-12-12",
   "publishedAt": "2026-12-11T22:30:01.633Z",
