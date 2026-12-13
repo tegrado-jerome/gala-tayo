@@ -1,5 +1,67 @@
 [
  {
+  "slug": "batanes-budget-day-things-to-do",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-13T08:30:00.963Z",
+  "format": "budget-challenge",
+  "sticker": "₱300 Challenge",
+  "title": "₱300 Things to Do in Batanes: ₱250 Spent",
+  "hook": "We gave ourselves ₱300 for Batanes and came back with stone house views and ₱50 change!",
+  "body": "Exploring Batanes does not take a fortune. We began at Vayang Rolling Hills, watching cows graze along green hills for zero pesos. A faluwa boat then took us across to Sabtang Island for ₱200 to see traditional Ivatan stone houses with grass roofs. To finish, we visited the six-sided Tayid Lighthouse in Mahatao for ₱50. That is only ₱250 spent from our ₱300 cap, leaving ₱50 in pocket. Go see it today!",
+  "meme": {
+   "top": "Me arriving with ₱300 for a massive Batanes day",
+   "bottom": "The Vayang cows watching me pay ₱0 to walk their hill"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Batanes",
+   "query": "things to do in Batanes",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Batanes",
+  "leadSlug": "vayang-rolling-hills-basco",
+  "picks": [
+   {
+    "slug": "vayang-rolling-hills-basco",
+    "name": "Vayang Rolling Hills",
+    "city": "Basco",
+    "canonicalPath": "/places/basco/vayang-rolling-hills-basco",
+    "why": "Wide-open green slopes where cows graze by the sea. Giant scenic views and completely free entry!",
+    "budgetMin": 0
+   },
+   {
+    "slug": "sabtang-island-chavayan-village-sabtang",
+    "name": "Sabtang Island and Chavayan Village",
+    "city": "Sabtang",
+    "canonicalPath": "/places/sabtang/sabtang-island-chavayan-village-sabtang",
+    "why": "Ride a faluwa boat to historic Ivatan stone houses with grass roofs. A full island trip for ₱200!",
+    "budgetMin": 200
+   },
+   {
+    "slug": "tayid-lighthouse-mahatao",
+    "name": "Tayid Lighthouse",
+    "city": "Mahatao",
+    "canonicalPath": "/places/mahatao/tayid-lighthouse-mahatao",
+    "why": "A white six-sided tower above green fields in Mahatao. Postcard hilltop views for just ₱50!",
+    "budgetMin": 50
+   }
+  ],
+  "budget": {
+   "cap": 300,
+   "total": 250
+  },
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "weekend-catanduanes-adventure-plan",
   "date": "2026-12-13",
   "publishedAt": "2026-12-12T22:30:01.262Z",
