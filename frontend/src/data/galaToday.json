@@ -1,5 +1,55 @@
 [
  {
+  "slug": "family-day-out-in-metro-manila-debate",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-13T22:30:01.375Z",
+  "format": "would-you-rather",
+  "sticker": "Would You Rather",
+  "title": "Two plans for a family day out in Metro Manila",
+  "hook": "Ocean tunnel thrills or hands-on galaxy science? Your family group chat has five minutes to vote!",
+  "body": "On one side, Manila Ocean Park lets you stroll through a 25-meter curved glass tunnel surrounded by sharks, rays, and marine life from Southeast Asia. On the other, The Mind Museum in BGC unleashes more than 250 hands-on exhibits across five galleries, plus a planetarium show. Are you staring down marine predators or pressing science buttons? Pick a side and go today!",
+  "meme": {
+   "top": "Would you rather walk beneath real sharks",
+   "bottom": "or let everyone push 250 science buttons?"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "family day out in Metro Manila",
+   "query": "family day out in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "manila-ocean-park",
+  "picks": [
+   {
+    "slug": "manila-ocean-park",
+    "name": "Manila Ocean Park",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/manila-ocean-park",
+    "why": "A 25-meter curved glass tunnel where sharks and stingrays glide right over your head!",
+    "budgetMin": 720
+   },
+   {
+    "slug": "the-mind-museum",
+    "name": "The Mind Museum",
+    "city": "Taguig",
+    "canonicalPath": "/places/taguig/the-mind-museum",
+    "why": "More than 250 interactive exhibits across five galleries, from sound experiments to a planetarium!",
+    "budgetMin": 625
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "batanes-budget-day-things-to-do",
   "date": "2026-12-13",
   "publishedAt": "2026-12-13T08:30:00.963Z",
