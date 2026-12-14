@@ -1,5 +1,66 @@
 [
  {
+  "slug": "sunset-spots-in-metro-manila-guide",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T08:30:01.080Z",
+  "format": "24-hours",
+  "sticker": "24 Hours in Metro Manila",
+  "title": "Sunset Spots in Metro Manila: A 24-Hour Chase",
+  "hook": "Arriving at 10 AM to chase the sunset is a bold move, but the light hits differently after a full day of roaming.",
+  "body": "Start your Monday walking the elevated, LED-lit promenade in Quezon City. By mid-afternoon, head to the 1.9 km Pasig River Esplanade to watch the sky turn gold over the water. Finally, land at the Roxas Boulevard Promenade Light Park to see the bay glow long after the sun dips. You planned for a simple sunset but ended up with a full city tour. Pack your bag and hit the road—the light is already moving.",
+  "meme": {
+   "top": "Arriving at 10 AM to chase the sunset",
+   "bottom": "The sun is definitely judging my schedule"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "sunset spots in Metro Manila",
+   "query": "sunset spots in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "quezon-memorial-circle-quezon-city",
+  "picks": [
+   {
+    "slug": "quezon-memorial-circle-quezon-city",
+    "name": "Quezon Memorial Circle and QC Elevated Promenade",
+    "city": "Quezon City",
+    "canonicalPath": "/places/quezon-city/quezon-memorial-circle-quezon-city",
+    "why": "A leafy, LED-lit walkway linking the circle to the park, perfect for killing time before the big show.",
+    "budgetMin": 0,
+    "time": "10 AM"
+   },
+   {
+    "slug": "pasig-river-esplanade-manila",
+    "name": "Pasig River Esplanade",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/pasig-river-esplanade-manila",
+    "why": "A 1.9 km path where you catch the sunset over the water before the fountains light up.",
+    "budgetMin": 0,
+    "time": "4:30 PM"
+   },
+   {
+    "slug": "roxas-boulevard-promenade-light-park",
+    "name": "Roxas Boulevard Promenade Light Park",
+    "city": "Pasay",
+    "canonicalPath": "/places/pasay/roxas-boulevard-promenade-light-park",
+    "why": "Decorative lighting creates a glowing bayside walk to enjoy long after the sun finishes its shift.",
+    "budgetMin": 0,
+    "time": "7 PM"
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 8,
+   "accuracy": 9,
+   "natural": 8,
+   "safe": 10
+  },
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
   "slug": "family-day-out-in-metro-manila-debate",
   "date": "2026-12-14",
   "publishedAt": "2026-12-13T22:30:01.375Z",
