@@ -641,5 +641,17 @@
       "free"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "dune 3",
+    "traffic": 100,
+    "date": "2026-12-15",
+    "intents": [
+      "activity",
+      "nightlife",
+      "mall",
+      "food-trip"
+    ],
+    "areaSlug": null
   }
 ]

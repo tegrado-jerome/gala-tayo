@@ -1,5 +1,63 @@
 [
  {
+  "slug": "payday-treat-ideas-metro-manila",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-14T22:30:00.896Z",
+  "format": "expectation-vs-reality",
+  "sticker": "Expectation vs Reality",
+  "title": "Try payday treat ideas in Metro Manila now",
+  "hook": "Your salary arrived this morning, and staying home tonight is officially off the table!",
+  "body": "You earned that paycheck, so spend it like you mean it. Head five floors above BGC to Gallery by Chele for a six- or ten-course feast made with local ingredients. Prefer street snacks? Ongpin Street in Binondo has warm dumplings and hopia waiting. Or tour Casa Manila in Intramuros and pretend you own an 1800s mansion with capiz windows for just ₱75. Go celebrate your hard work today!",
+  "meme": {
+   "top": "Expectation: a sensible Tuesday dinner",
+   "bottom": "Reality: you ordered ten courses five floors up"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "payday treat ideas in Metro Manila",
+   "query": "payday treat ideas in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "binondo-chinatown",
+  "picks": [
+   {
+    "slug": "gallery-by-chele",
+    "name": "Gallery by Chele",
+    "city": "Taguig",
+    "canonicalPath": "/places/taguig/gallery-by-chele",
+    "why": "A ten-course feast five floors above BGC using local ingredients and herbs from their own garden!",
+    "budgetMin": 3500
+   },
+   {
+    "slug": "binondo-chinatown",
+    "name": "Binondo Chinatown",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/binondo-chinatown",
+    "why": "Expectation was one dumpling on Ongpin Street, but you are leaving with boxes of hopia and lumpia!",
+    "budgetMin": 0
+   },
+   {
+    "slug": "casa-manila",
+    "name": "Casa Manila",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/casa-manila",
+    "why": "Pay ₱75 to roam a grand sala and look out capiz windows like you just bought an 1800s mansion!",
+    "budgetMin": 75
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "sunset-spots-in-metro-manila-guide",
   "date": "2026-12-14",
   "publishedAt": "2026-12-14T08:30:01.080Z",
