@@ -653,5 +653,19 @@
       "food-trip"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "simbang gabi schedule",
+    "traffic": 200,
+    "date": "2026-12-15",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
   }
 ]
