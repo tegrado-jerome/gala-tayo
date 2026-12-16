@@ -681,5 +681,30 @@
       "free"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "vanessa kirby",
+    "traffic": 200,
+    "date": "2026-12-16",
+    "intents": [
+      "rainy-day",
+      "cafe",
+      "mall",
+      "cinema",
+      "museum"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "x men",
+    "traffic": 200,
+    "date": "2026-12-16",
+    "intents": [
+      "activity",
+      "nightlife",
+      "mall",
+      "food-trip"
+    ],
+    "areaSlug": null
   }
 ]
