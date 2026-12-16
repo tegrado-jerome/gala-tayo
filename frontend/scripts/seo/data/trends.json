@@ -667,5 +667,19 @@
       "free"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "sm",
+    "traffic": 100,
+    "date": "2026-12-16",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
   }
 ]

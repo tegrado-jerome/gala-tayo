@@ -1,5 +1,63 @@
 [
  {
+  "slug": "metro-manila-main-character-moments",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-15T22:30:01.177Z",
+  "format": "main-character",
+  "sticker": "Main Character Moments",
+  "title": "Cinematic things to do in Metro Manila today",
+  "hook": "Metro Manila is your movie set today, and you are definitely not playing a background extra!",
+  "body": "Cue your personal film score because Wednesday is movie day in the city! Start by facing the huge Spoliarium inside the grand Old Legislative Building. Next, gaze up at the towering Tree of Life beneath a sunny glass dome. Wrap your afternoon pacing the stone heights of Baluarte de Santa Barbara over the Pasig River. Your camera roll is about to look like a blockbuster poster. Go take center stage today!",
+  "meme": {
+   "top": "Walking into the grand Old Legislative Building",
+   "bottom": "Standing before the Spoliarium like you painted it"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Metro Manila",
+   "query": "things to do in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "national-museum-of-fine-arts",
+  "picks": [
+   {
+    "slug": "national-museum-of-fine-arts",
+    "name": "National Museum of Fine Arts",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/national-museum-of-fine-arts",
+    "why": "Step into the Old Legislative Building and face the huge Spoliarium. Cue the dramatic orchestra hit!",
+    "budgetMin": 0
+   },
+   {
+    "slug": "national-museum-of-natural-history",
+    "name": "National Museum of Natural History",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/national-museum-of-natural-history",
+    "why": "Stand beneath the giant Tree of Life under the glass dome like it is your villain origin monologue.",
+    "budgetMin": 0
+   },
+   {
+    "slug": "fort-santiago",
+    "name": "Fort Santiago",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/fort-santiago",
+    "why": "Stroll Baluarte de Santa Barbara above the Pasig River. Dramatic wind in your hair sold separately!",
+    "budgetMin": 75
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 8,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "payday-treat-ideas-metro-manila",
   "date": "2026-12-15",
   "publishedAt": "2026-12-14T22:30:00.896Z",
