@@ -673,5 +673,12 @@
       "food-trip"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "recom echiverri",
+    "traffic": 1000,
+    "date": "2026-12-17",
+    "intents": [],
+    "areaSlug": "caloocan"
   }
 ]
