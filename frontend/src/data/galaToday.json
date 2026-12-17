@@ -1,5 +1,66 @@
 [
  {
+  "slug": "history-trip-metro-manila-tier-list",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T22:30:01.032Z",
+  "format": "tier-list",
+  "sticker": "Tier List",
+  "title": "History Trip in Metro Manila: The Tier List",
+  "hook": "Why read about the past when you can walk straight into these architectural time machines today?",
+  "body": "Forget dusty textbooks and boring plaques. You want to touch the stone and feel the steel of old Manila. Whether it is an entire city trapped in walls or a building made of literal metal, these spots turn history into a real-life playground. Your Thursday afternoon just got a lot more interesting, and your camera roll is about to get very heavy. Grab your walking shoes and start these stories before the sun sets on your stroll through the city.",
+  "meme": {
+   "top": "Trying to look mysterious at the ruins",
+   "bottom": "Just realizing I am wearing neon sneakers"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "history trip in Metro Manila",
+   "query": "history trip in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "intramuros",
+  "picks": [
+   {
+    "slug": "intramuros",
+    "name": "Intramuros",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/intramuros",
+    "why": "A whole walled city instead of just one spot. You come for a quick look and end up walking the ramparts.",
+    "budgetMin": 0,
+    "tier": "S"
+   },
+   {
+    "slug": "san-sebastian-basilica",
+    "name": "San Sebastian Basilica",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/san-sebastian-basilica",
+    "why": "The only all-steel church in the country. It looks like marble but is secretly a massive metal puzzle.",
+    "budgetMin": 0,
+    "tier": "A"
+   },
+   {
+    "slug": "san-agustin-museum",
+    "name": "San Agustin Museum",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/san-agustin-museum",
+    "why": "A look at the old monastery life. It lost the top spot only because the original stone stairs demand cardio.",
+    "budgetMin": 200,
+    "tier": "B"
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
   "slug": "metro-manila-main-character-moments",
   "date": "2026-12-16",
   "publishedAt": "2026-12-15T22:30:01.177Z",
