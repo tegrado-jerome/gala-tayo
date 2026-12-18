@@ -1,5 +1,126 @@
 [
  {
+  "slug": "group-day-out-metro-manila-expectations",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-18T08:30:01.166Z",
+  "format": "expectation-vs-reality",
+  "sticker": "Expectation vs Reality",
+  "title": "A group day out in Metro Manila with big wins",
+  "hook": "You agreed on a quick meetup, but now everyone is posing inside 100 optical illusion murals!",
+  "body": "Group plans rarely go as scripted, and that is why they are brilliant! At Art in Island, your polite snapshot turns into a full photo shoot across 3,800 square meters. Star City takes your calm afternoon straight into Snow World and spinning thrill rides. Then Cubao Expo turns a fast merienda into hours of browsing vintage records and art galleries. Round up the group chat and head out today!",
+  "meme": {
+   "top": "Expectation: one calm group photo",
+   "bottom": "Reality: screaming inside a 3D optical illusion"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "group day out in Metro Manila",
+   "query": "group day out in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "star-city",
+  "picks": [
+   {
+    "slug": "art-in-island",
+    "name": "Art in Island",
+    "city": "Quezon City",
+    "canonicalPath": "/places/quezon-city/art-in-island",
+    "why": "Around 100 interactive 3D murals mean your calm museum plan turns into total optical-illusion comedy!",
+    "budgetMin": 850
+   },
+   {
+    "slug": "star-city",
+    "name": "Star City",
+    "city": "Pasay",
+    "canonicalPath": "/places/pasay/star-city",
+    "why": "You said one ride, but carnival lights, thrill rides and Snow World keep everyone screaming until dark!",
+    "budgetMin": 699
+   },
+   {
+    "slug": "cubao-expo",
+    "name": "Cubao Expo",
+    "city": "Quezon City",
+    "canonicalPath": "/places/quezon-city/cubao-expo",
+    "why": "Expected a quick stop, stayed all Friday evening for vintage vinyl, antique shops and indie galleries!",
+    "budgetMin": 200
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 8,
+   "accuracy": 9,
+   "natural": 8,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
+  "slug": "guess-metro-manila-photo-spots",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-18T01:54:01.804Z",
+  "format": "guess-the-place",
+  "sticker": "Guess the Place",
+  "title": "Guess This Pick: Metro Manila Photo Spots",
+  "hook": "Step onto this riverside sidewalk and your phone suddenly looks like a vintage film reel!",
+  "body": "Skip the usual mall backdrop today. Solve our clues to hit a riverside sidewalk with ornate lamp posts and European flair before the light fades. Then walk right over to Intramuros to marvel at San Agustin Church and its 3D trompe-l'oeil ceiling, before catching Manila Cathedral and its glowing stained-glass windows facing Plaza Roma. Friday evening is calling, so clear that phone storage and start your golden-hour stroll right now!",
+  "meme": {
+   "top": "Heading out for one quick test shot",
+   "bottom": "Still snapping when the lamp posts glow at blue hour"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "Metro Manila photo spots",
+   "query": "Metro Manila photo spots",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "jones-bridge",
+  "picks": [
+   {
+    "slug": "jones-bridge",
+    "name": "Jones Bridge",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/jones-bridge",
+    "why": "Paris energy over the Pasig River with ornate lamp posts that glow at blue hour. Pure camera gold!",
+    "budgetMin": 0
+   },
+   {
+    "slug": "san-agustin-church",
+    "name": "San Agustin Church",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/san-agustin-church",
+    "why": "Step inside to see a trompe-l'oeil ceiling that looks completely 3D under the grand Baroque altars!",
+    "budgetMin": 0
+   },
+   {
+    "slug": "manila-cathedral",
+    "name": "Manila Cathedral",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/manila-cathedral",
+    "why": "Facing Plaza Roma, this rebuilt classic stuns with glowing stained-glass windows and a massive pipe organ!",
+    "budgetMin": 0
+   }
+  ],
+  "clues": [
+   "It crosses the Pasig River with Paris energy.",
+   "Restored to an old-world look with ornate lamp posts and statues.",
+   "A quick photo stop on the sidewalk with views toward Binondo."
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "history-trip-metro-manila-tier-list",
   "date": "2026-12-17",
   "publishedAt": "2026-12-16T22:30:01.032Z",

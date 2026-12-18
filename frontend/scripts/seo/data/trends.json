@@ -1,39 +1,5 @@
 [
   {
-    "title": "gerald bantag poultry farm operation",
-    "traffic": 1000,
-    "date": "2026-11-02",
-    "intents": [
-      "family",
-      "barkada",
-      "date",
-      "hotel",
-      "activity",
-      "free"
-    ],
-    "areaSlug": null
-  },
-  {
-    "title": "barangay ginebra san miguel matchup",
-    "traffic": 500,
-    "date": "2026-11-02",
-    "intents": [],
-    "areaSlug": "manila"
-  },
-  {
-    "title": "heat index",
-    "traffic": 1000,
-    "date": "2026-11-02",
-    "intents": [
-      "rainy-day",
-      "cafe",
-      "mall",
-      "cinema",
-      "museum"
-    ],
-    "areaSlug": null
-  },
-  {
     "title": "earthquake",
     "traffic": 200,
     "date": "2026-11-04",
@@ -680,5 +646,44 @@
     "date": "2026-12-17",
     "intents": [],
     "areaSlug": "caloocan"
+  },
+  {
+    "title": "supermoon",
+    "traffic": 500,
+    "date": "2026-12-18",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "x men",
+    "traffic": 100,
+    "date": "2026-12-18",
+    "intents": [
+      "activity",
+      "nightlife",
+      "mall",
+      "food-trip"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "road warriors vs tnt katropa",
+    "traffic": 10000,
+    "date": "2026-12-18",
+    "intents": [
+      "rainy-day",
+      "cafe",
+      "mall",
+      "cinema",
+      "museum"
+    ],
+    "areaSlug": null
   }
 ]
