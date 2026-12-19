@@ -685,5 +685,19 @@
       "museum"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "christmas port traffic surge ph",
+    "traffic": 200,
+    "date": "2026-12-19",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
   }
 ]
