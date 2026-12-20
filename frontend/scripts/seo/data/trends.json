@@ -1,12 +1,5 @@
 [
   {
-    "title": "earthquake",
-    "traffic": 200,
-    "date": "2026-11-04",
-    "intents": [],
-    "areaSlug": "manila"
-  },
-  {
     "title": "rain or shine vs converge",
     "traffic": 5000,
     "date": "2026-11-06",

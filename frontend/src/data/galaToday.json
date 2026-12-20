@@ -1,5 +1,67 @@
 [
  {
+  "slug": "surigao-del-norte-weekend-budget-picks",
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-19T22:30:01.064Z",
+  "format": "budget-challenge",
+  "sticker": "₱300 Challenge",
+  "title": "Things to do in Surigao del Norte this weekend: ₱100!",
+  "hook": "We took ₱300 across Surigao del Norte and spent only ₱100. That leaves ₱200 for merienda on the road!",
+  "body": "Got ₱300 for a Sunday escape? We hit three island stops for just ₱100 total! Float through crystal-clear lagoons at Magpupungko Rock Pools during low tide for ₱50. Swing into calm green water at Maasin River for another ₱50. Then stroll the wooden boardwalk at Cloud 9 for free to watch surfers drop into the barrel at sunset. That leaves a clean ₱200 for snacks. Grab your crew and head out today!",
+  "meme": {
+   "top": "Me with ₱300 ready for a Sunday in Surigao",
+   "bottom": "Watching sunset barrels at Cloud 9 with ₱200 change"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Surigao del Norte this weekend",
+   "query": "things to do in Surigao del Norte this weekend",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Surigao del Norte",
+  "leadSlug": "cloud-9-siargao",
+  "picks": [
+   {
+    "slug": "magpupungko-rock-pools-pilar",
+    "name": "Magpupungko Rock Pools",
+    "city": "Siargao",
+    "canonicalPath": "/places/general-luna-siargao/magpupungko-rock-pools-pilar",
+    "why": "Crystal-clear lagoons revealed at low tide for just ₱50. Jump, float, and relax on the white beach!",
+    "budgetMin": 50
+   },
+   {
+    "slug": "maasin-river-siargao",
+    "name": "Maasin River",
+    "city": "Siargao",
+    "canonicalPath": "/places/general-luna-siargao/maasin-river-siargao",
+    "why": "Calm green river water, coconut palms, and rope swings for ₱50. The classic swim stop delivers!",
+    "budgetMin": 50
+   },
+   {
+    "slug": "cloud-9-siargao",
+    "name": "Cloud 9 Boardwalk",
+    "city": "Siargao",
+    "canonicalPath": "/places/general-luna-siargao/cloud-9-siargao",
+    "why": "A wooden boardwalk over the reef to watch surfers barrel at sunset. Zero entry fee required!",
+    "budgetMin": 0
+   }
+  ],
+  "budget": {
+   "cap": 300,
+   "total": 100
+  },
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "batanes-weekend-famous-vs-hidden-gem",
   "date": "2026-12-19",
   "publishedAt": "2026-12-19T08:30:00.893Z",
