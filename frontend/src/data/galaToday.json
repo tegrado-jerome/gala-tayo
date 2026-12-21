@@ -1,5 +1,66 @@
 [
  {
+  "slug": "things-to-do-in-metro-manila-day",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-20T22:30:00.969Z",
+  "format": "24-hours",
+  "sticker": "24 Hours in Metro Manila",
+  "title": "Things to do in Metro Manila in 24 Hours",
+  "hook": "From Kilometer Zero honor guards to a 1937 airport control tower, tackle a full Monday across the city!",
+  "body": "Start at Rizal Park by Manila Bay, where honor guards stand watch at the Rizal Monument and Kilometer Zero waits nearby. By afternoon, head right behind Quirino Grandstand to Manila Ocean Park, where a 25-meter curved glass tunnel lets sharks swim over your head. Finish Monday at Ayala Triangle inside Blackbird, dining in an Art Deco tower built in 1937 as Manila's first commercial airport terminal. Get moving today!",
+  "meme": {
+   "top": "9 AM: standing at Kilometer Zero like a serious tourist",
+   "bottom": "10 AM: trying to make the honor guard blink"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Metro Manila",
+   "query": "things to do in Metro Manila",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Metro Manila",
+  "leadSlug": "rizal-park-luneta-park",
+  "picks": [
+   {
+    "slug": "rizal-park-luneta-park",
+    "name": "Rizal Park / Luneta Park",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/rizal-park-luneta-park",
+    "why": "Find the Kilometer Zero marker and watch the honor guards stand by the Rizal Monument.",
+    "budgetMin": 0,
+    "time": "9 AM"
+   },
+   {
+    "slug": "manila-ocean-park",
+    "name": "Manila Ocean Park",
+    "city": "Manila",
+    "canonicalPath": "/places/manila/manila-ocean-park",
+    "why": "Walk through the 25-meter curved glass tunnel as sharks and rays swim right over your head.",
+    "budgetMin": 720,
+    "time": "1 PM"
+   },
+   {
+    "slug": "blackbird-at-the-nielson-tower",
+    "name": "Blackbird at the Nielson Tower",
+    "city": "Makati",
+    "canonicalPath": "/places/makati/blackbird-at-the-nielson-tower",
+    "why": "Dinner inside the Art Deco Nielson Tower, Manila's first commercial airport terminal from 1937.",
+    "budgetMin": 1500,
+    "time": "6 PM"
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "surigao-del-norte-weekend-budget-picks",
   "date": "2026-12-20",
   "publishedAt": "2026-12-19T22:30:01.064Z",
