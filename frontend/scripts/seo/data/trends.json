@@ -706,5 +706,50 @@
       "free"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "2026 christmas mall opening times",
+    "traffic": 100,
+    "date": "2026-12-21",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free",
+      "nightlife",
+      "mall",
+      "food-trip"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "fuel prices",
+    "traffic": 2000,
+    "date": "2026-12-21",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "peso",
+    "traffic": 2000,
+    "date": "2026-12-21",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
   }
 ]
