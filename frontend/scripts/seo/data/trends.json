@@ -1,18 +1,5 @@
 [
   {
-    "title": "rain or shine vs converge",
-    "traffic": 5000,
-    "date": "2026-11-06",
-    "intents": [
-      "rainy-day",
-      "cafe",
-      "mall",
-      "cinema",
-      "museum"
-    ],
-    "areaSlug": null
-  },
-  {
     "title": "gta 6 release date",
     "traffic": 500,
     "date": "2026-11-09",
