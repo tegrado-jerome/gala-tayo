@@ -745,5 +745,31 @@
     "date": "2026-12-23",
     "intents": [],
     "areaSlug": "quezon-city"
+  },
+  {
+    "title": "al-ahli vs al-nassr",
+    "traffic": 200,
+    "date": "2026-12-23",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "mmff",
+    "traffic": 200,
+    "date": "2026-12-23",
+    "intents": [
+      "activity",
+      "nightlife",
+      "mall",
+      "food-trip"
+    ],
+    "areaSlug": "manila"
   }
 ]
