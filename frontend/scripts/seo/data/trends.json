@@ -738,5 +738,12 @@
       "free"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "clint eastwood",
+    "traffic": 2000,
+    "date": "2026-12-23",
+    "intents": [],
+    "areaSlug": "quezon-city"
   }
 ]
