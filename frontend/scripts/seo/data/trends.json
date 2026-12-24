@@ -771,5 +771,61 @@
       "food-trip"
     ],
     "areaSlug": "manila"
+  },
+  {
+    "title": "count down for christmas",
+    "traffic": 200,
+    "date": "2026-12-24",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "countdown to christmas",
+    "traffic": 2000,
+    "date": "2026-12-24",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "heart",
+    "traffic": 100,
+    "date": "2026-12-24",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "christmas countdown",
+    "traffic": 2000,
+    "date": "2026-12-24",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
   }
 ]
