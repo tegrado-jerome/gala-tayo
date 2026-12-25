@@ -1,5 +1,63 @@
 [
  {
+  "slug": "trending-topics-christmas-day-storylines-negros",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T02:52:28.390Z",
+  "format": "expectation-vs-reality",
+  "sticker": "Expectation vs Reality",
+  "title": "Trending topics christmas day storylines in Negros",
+  "hook": "Trade couch marathons for 385 fish species and wild sea turtles at Apo Island today!",
+  "body": "You planned on couch boredom and reruns, but Negros Oriental rewrote the script. Expecting a lazy morning? Apo Island throws green turtles and 385 fish species into your view. Thinking mountain lakes are quiet? Balinsasayao serves misty kayak paddling under rainforest ridges. Even a simple swim turns into cold spring pools and a zipline at Forest Camp. Pack your bag and head out today!",
+  "meme": {
+   "top": "Expectation: five hours of holiday TV on the couch",
+   "bottom": "Reality: green turtles stole the entire camera roll"
+  },
+  "topic": {
+   "kind": "trend",
+   "title": "Trending Topics: Christmas Day storylines",
+   "query": "trending topics christmas day storylines",
+   "source": "NBA.com",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOYV8tOXJ2ekFsNHo5N2F1bXh1em9IUDVuRkZLd1RDeENJSEJtRHFhYnE0bXgzY1pobENSTGFyNjJnOUYtNlFGWjg3SzRLTkd3SlJpeDJscm0xT1AxVGRlMzlpM1p2TVJFOUdmUG1UeVNNcjBSYzlKSA?oc=5"
+  },
+  "weather": null,
+  "area": "Negros Oriental",
+  "leadSlug": "apo-island-dauin",
+  "picks": [
+   {
+    "slug": "apo-island-dauin",
+    "name": "Apo Island",
+    "city": "Dauin",
+    "canonicalPath": "/places/dauin/apo-island-dauin",
+    "why": "Swim alongside hawksbill turtles and 385 fish species across a reef protected since 1982!",
+    "budgetMin": 1500
+   },
+   {
+    "slug": "balinsasayao-twin-lakes",
+    "name": "Balinsasayao Twin Lakes Natural Park",
+    "city": "Sibulan",
+    "canonicalPath": "/places/sibulan/balinsasayao-twin-lakes",
+    "why": "Kayak across misty Lake Balinsasayao and listen for endangered Visayan tarictic hornbills.",
+    "budgetMin": 150
+   },
+   {
+    "slug": "forest-camp-valencia",
+    "name": "Forest Camp",
+    "city": "Valencia, Negros Oriental",
+    "canonicalPath": "/places/valencia-negros-oriental/forest-camp-valencia",
+    "why": "Zipline over the stream, explore cold spring pools, and grab a riverside hut for lunch.",
+    "budgetMin": 180
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 8,
+   "accuracy": 10,
+   "natural": 8,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "things-to-do-in-metro-manila-day",
   "date": "2026-12-21",
   "publishedAt": "2026-12-20T22:30:00.969Z",

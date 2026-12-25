@@ -1,31 +1,5 @@
 [
   {
-    "title": "gta 6 release date",
-    "traffic": 500,
-    "date": "2026-11-09",
-    "intents": [
-      "date"
-    ],
-    "areaSlug": null
-  },
-  {
-    "title": "pal seat sale",
-    "traffic": 200,
-    "date": "2026-11-09",
-    "intents": [
-      "family",
-      "barkada",
-      "date",
-      "hotel",
-      "activity",
-      "free",
-      "nightlife",
-      "mall",
-      "food-trip"
-    ],
-    "areaSlug": "manila"
-  },
-  {
     "title": "shopee",
     "traffic": 500,
     "date": "2026-11-10",
@@ -825,6 +799,61 @@
       "hotel",
       "activity",
       "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "knicks vs spurs",
+    "traffic": 500,
+    "date": "2026-12-25",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "full moon supermoon 2026",
+    "traffic": 1000,
+    "date": "2026-12-25",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "chinese new year 2027",
+    "traffic": 100,
+    "date": "2026-12-25",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "moon",
+    "traffic": 100,
+    "date": "2026-12-25",
+    "intents": [
+      "rainy-day",
+      "cafe",
+      "mall",
+      "cinema",
+      "museum"
     ],
     "areaSlug": null
   }
