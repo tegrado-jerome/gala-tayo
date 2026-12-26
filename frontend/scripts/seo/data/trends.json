@@ -1,22 +1,5 @@
 [
   {
-    "title": "shopee",
-    "traffic": 500,
-    "date": "2026-11-10",
-    "intents": [
-      "family",
-      "barkada",
-      "date",
-      "hotel",
-      "activity",
-      "free",
-      "nightlife",
-      "mall",
-      "food-trip"
-    ],
-    "areaSlug": null
-  },
-  {
     "title": "asean",
     "traffic": 200,
     "date": "2026-11-11",
@@ -854,6 +837,48 @@
       "mall",
       "cinema",
       "museum"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "alex caruso",
+    "traffic": 200,
+    "date": "2026-12-26",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "shai gilgeous-alexander",
+    "traffic": 200,
+    "date": "2026-12-26",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "jaden mcdaniels",
+    "traffic": 200,
+    "date": "2026-12-26",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
     ],
     "areaSlug": null
   }
