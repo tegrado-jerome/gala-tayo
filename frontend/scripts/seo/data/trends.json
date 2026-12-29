@@ -874,5 +874,25 @@
       "free"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "alex eala 2027 wta season",
+    "traffic": 200,
+    "date": "2026-12-29",
+    "intents": [
+      "date"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "2027 el niño assistance gsis",
+    "traffic": 5000,
+    "date": "2026-12-29",
+    "intents": [
+      "food",
+      "food-trip",
+      "cafe"
+    ],
+    "areaSlug": null
   }
 ]
