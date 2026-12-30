@@ -1,5 +1,67 @@
 [
  {
+  "slug": "calabarzon-holiday-budget-challenge",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-29T22:30:00.820Z",
+  "format": "budget-challenge",
+  "sticker": "₱300 Challenge",
+  "title": "Things to do in Calabarzon this holiday for ₱200",
+  "hook": "A 360-degree view deck and two waterfall swims for ₱200? We still have ₱100 left for merienda!",
+  "body": "Holiday freedom does not need a big budget! We capped our day at ₱300 across Calabarzon and spent exactly ₱200. Start on the swaying hanging bridge at Cloud 9 for skyline sights, cool off under Tanay's wide curtain of water at Daranak Falls, and hike to the 50-meter drop of Buruwisan Falls. You still have ₱100 in your pocket for merienda, so get out of the house today!",
+  "meme": {
+   "top": "Crossing a swaying hanging bridge for ₱100",
+   "bottom": "Looking down and realizing my knees did not agree"
+  },
+  "topic": {
+   "kind": "evergreen",
+   "title": "things to do in Calabarzon this holiday",
+   "query": "things to do in Calabarzon this holiday",
+   "source": null,
+   "url": null
+  },
+  "weather": null,
+  "area": "Calabarzon",
+  "leadSlug": "daranak-falls-tanay",
+  "picks": [
+   {
+    "slug": "cloud-9-antipolo",
+    "name": "Cloud 9 360° View and Hanging Bridge",
+    "city": "Antipolo",
+    "canonicalPath": "/places/antipolo/cloud-9-antipolo",
+    "why": "Cross the swaying hanging bridge to a 360-degree view deck over the city for just ₱100!",
+    "budgetMin": 100
+   },
+   {
+    "slug": "daranak-falls-tanay",
+    "name": "Daranak Falls",
+    "city": "Tanay",
+    "canonicalPath": "/places/tanay/daranak-falls-tanay",
+    "why": "A wide curtain of cool water just steps from the Tanay road. Entrance is only ₱50!",
+    "budgetMin": 50
+   },
+   {
+    "slug": "buruwisan-falls-mount-romelo-siniloan",
+    "name": "Buruwisan Falls (Mount Romelo)",
+    "city": "Siniloan",
+    "canonicalPath": "/places/siniloan/buruwisan-falls-mount-romelo-siniloan",
+    "why": "Hike through forest shade to a 50-meter plunge in the Sierra Madre foothills for ₱50!",
+    "budgetMin": 50
+   }
+  ],
+  "budget": {
+   "cap": 300,
+   "total": 200
+  },
+  "review": {
+   "funny": 8,
+   "purpose": 9,
+   "accuracy": 10,
+   "natural": 9,
+   "safe": 10
+  },
+  "model": "gemini-3.8-flash"
+ },
+ {
   "slug": "trending-topics-christmas-day-storylines-negros",
   "date": "2026-12-25",
   "publishedAt": "2026-12-25T02:52:28.390Z",
