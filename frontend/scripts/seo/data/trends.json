@@ -894,5 +894,67 @@
       "cafe"
     ],
     "areaSlug": null
+  },
+  {
+    "title": "new year&apos;s eve",
+    "traffic": 10000,
+    "date": "2026-12-30",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "fireworks",
+    "traffic": 500,
+    "date": "2026-12-30",
+    "intents": [
+      "activity",
+      "nightlife",
+      "mall",
+      "food-trip"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "grocery store",
+    "traffic": 200,
+    "date": "2026-12-30",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free",
+      "nightlife",
+      "mall",
+      "food-trip",
+      "food",
+      "cafe"
+    ],
+    "areaSlug": null
+  },
+  {
+    "title": "new years eve",
+    "traffic": 200,
+    "date": "2026-12-30",
+    "intents": [
+      "family",
+      "barkada",
+      "date",
+      "hotel",
+      "activity",
+      "free",
+      "nightlife",
+      "mall",
+      "food-trip"
+    ],
+    "areaSlug": null
   }
 ]
