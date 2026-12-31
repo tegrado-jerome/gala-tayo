@@ -1,5 +1,66 @@
 [
  {
+  "slug": "new-years-eve-central-luzon-adventure",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-30T22:30:00.557Z",
+  "format": "24-hours",
+  "sticker": "24 Hours in Central Luzon",
+  "title": "24 Hours in Central Luzon for New Year s Eve",
+  "hook": "Swap the crowded parties for a volcano crater, a water slide, and a volcanic mud pack.",
+  "body": "Kick off your final morning with a 4x4 ride across lahar fields to see the turquoise lake inside Mount Pinatubo. By afternoon, head to Aqua Planet to brave 38 slides, including one that drops you into a 360-degree loop. When the sun dips low, finish at the canyons of Puning Hot Spring for a full-body mud pack and a warm soak. Wash off the entire year before the clock strikes midnight. The route is set and the 4x4 is ready. Go now!",
+  "meme": {
+   "top": "6 AM: 4x4 through the lahar fields.",
+   "bottom": "6 PM: Now I am a mud-covered human dumpling."
+  },
+  "topic": {
+   "kind": "trend",
+   "title": "new year's eve",
+   "query": "new year s eve",
+   "source": "Google Trends",
+   "url": null
+  },
+  "weather": null,
+  "area": "Central Luzon",
+  "leadSlug": "mount-pinatubo-crater-trek",
+  "picks": [
+   {
+    "slug": "mount-pinatubo-crater-trek",
+    "name": "Mount Pinatubo Crater Trek",
+    "city": "Capas",
+    "canonicalPath": "/places/capas/mount-pinatubo-crater-trek",
+    "why": "A bumpy 4x4 ride to a turquoise lake inside a caldera formed after the 1991 eruption.",
+    "budgetMin": 2500,
+    "time": "6 AM"
+   },
+   {
+    "slug": "aqua-planet-mabalacat",
+    "name": "Aqua Planet",
+    "city": "Mabalacat",
+    "canonicalPath": "/places/mabalacat/aqua-planet-mabalacat",
+    "why": "A 10-hectare park with 38 slides, including an Aqua Loop that drops you into a 360-degree loop.",
+    "budgetMin": 1080,
+    "time": "1 PM"
+   },
+   {
+    "slug": "puning-hot-spring-angeles",
+    "name": "Puning Hot Spring",
+    "city": "Angeles",
+    "canonicalPath": "/places/angeles/puning-hot-spring-angeles",
+    "why": "A 4x4 ride to canyon hot springs with a full-body mud pack and a warm volcanic sand spa.",
+    "budgetMin": 4800,
+    "time": "5 PM"
+   }
+  ],
+  "review": {
+   "funny": 8,
+   "purpose": 8,
+   "accuracy": 10,
+   "natural": 8,
+   "safe": 10
+  },
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
   "slug": "calabarzon-holiday-budget-challenge",
   "date": "2026-12-30",
   "publishedAt": "2026-12-29T22:30:00.820Z",
